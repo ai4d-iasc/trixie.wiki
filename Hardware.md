@@ -12,8 +12,6 @@ Trixie is a GPU cluster consisting of 29 nodes, each with NVIDIA V100 GPU and a 
 * nGPU = 
 local scratch size = 
 
-# Interconnect
-
 # Filesystem
 
 * /home/username
