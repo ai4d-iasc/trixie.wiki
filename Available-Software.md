@@ -1,0 +1,3 @@
+Software currently installed on Trixie:
+- ...
+-
