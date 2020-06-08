@@ -1,15 +1,27 @@
 # AI4Design
-## ai4d_bio_01 AI for Drug Design Tchagang, Alain
-## ai4d_bio_02 Precision Discovery in Bio Sytems Shao, Xiaojian
-## ai4d_bio_03 Multi-Targeted Therapeutics Fauteux, François
-## ai4d_bio_04a Protein Design Drugs & Gene Paquet, Eric
-## ai4d_bio_04b AI Simulation of Bio Systems Cuperlovic-Culf, Miroslav
-## ai4d_bio_04c Digital-Twining of Bioreactor Belacel, Nabil
-## ai4d_core_01 AI-based Shape Optimization Shu, Chang
-## ai4d_core_05 Design of Superconductive Tapes Valdes, Julio
-## ai4d_core_06 Intelligent Design Guo, Hong Yu
-## ai4d_core_03 Simulation & Design of Materials Tchagang, Alain
-## ai4d_core_04 Spectroscopic Signatures Tamblyn, Isaac
+## ai4d_bio_01 
+AI for Drug Design Tchagang, Alain
+## ai4d_bio_02 
+Precision Discovery in Bio Sytems Shao, Xiaojian
+## ai4d_bio_03 
+Multi-Targeted Therapeutics Fauteux, François
+## ai4d_bio_04a 
+Protein Design Drugs & Gene Paquet, Eric
+## ai4d_bio_04b 
+AI Simulation of Bio Systems Cuperlovic-Culf, Miroslav
+## ai4d_bio_04c 
+Digital-Twining of Bioreactor Belacel, Nabil
+## ai4d_core_01 
+AI-based Shape Optimization Shu, Chang
+## ai4d_core_05 
+Design of Superconductive Tapes Valdes, Julio
+## ai4d_core_06 
+Intelligent Design Guo, Hong Yu
+## ai4d_core_03 
+Simulation & Design of Materials Tchagang, Alain
+## ai4d_core_04 
+Spectroscopic Signatures Tamblyn, Isaac
+
 # COVID
 
 # DT Digital Technologies 
