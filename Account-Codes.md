@@ -1,8 +1,8 @@
 # AI4Design
 ## ai4d_bio_01 
-AI for Drug Design Tchagang, Alain
+AI for Drug Design, NRC-PI: Tchagang, Alain
 ## ai4d_bio_02 
-Precision Discovery in Bio Sytems Shao, Xiaojian
+Precision Discovery in Bio Sytems, NRC-PI:Shao, Xiaojian
 ## ai4d_bio_03 
 Multi-Targeted Therapeutics Fauteux, François
 ## ai4d_bio_04a 
@@ -17,6 +17,8 @@ AI-based Shape Optimization Shu, Chang
 Design of Superconductive Tapes Valdes, Julio
 ## ai4d_core_06 
 Intelligent Design Guo, Hong Yu
+## ai4d_mat_02
+Automated Material Synthesis using Deep Reinforcement Learning, Tamblyn, Isaac
 ## ai4d_mat_03 
 Simulation & Design of Materials Tchagang, Alain
 ## ai4d_mat_04 
