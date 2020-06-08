@@ -1,12 +1,19 @@
 Trixie use the slurm scheduler to manage jobs
 
-<code>
+Here is a simple job which runs the python code hello.py
+
+Contents of hello.py
+```
+print('Hello world')
+```
+
+```
 #!/bin/bash
 #SBATCH -J helloworld
 
 module load conda
 srun python ~/hello.py
-</code>
+```
 
 In order for a job to run on Trixie, it must be "billed" against an approved project. Users are able to charge different projects depending on what their activity is for.
 
