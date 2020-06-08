@@ -15,7 +15,7 @@ Not currently possible
 [[Running jobs]]
 
 # Description of the cluster
-See the full page
+[[Trixie hardware]]
 # Available software
 See the full page, or on trixie, use the command 
 
