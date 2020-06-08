@@ -11,6 +11,9 @@ Accounts can be obtained through the AI4D Program Manager, Kevin Thomson. They w
 - From outside NRC
 Not currently possible
 
+# Running jobs
+[[Running jobs]]
+
 # Description of the cluster
 See the full page
 # Available software
