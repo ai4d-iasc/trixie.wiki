@@ -21,6 +21,10 @@ Intelligent Design Guo, Hong Yu
 Simulation & Design of Materials Tchagang, Alain
 ## ai4d_core_04 
 Spectroscopic Signatures Tamblyn, Isaac
+## ai4d_photo-01a 
+Miniaturization HP Components Grinberg, Yuri
+## ai4d_photo-01c 
+AI-assisted Inverse Design Grinberg, Yuri
 
 # COVID
 
