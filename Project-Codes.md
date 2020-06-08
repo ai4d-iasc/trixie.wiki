@@ -17,9 +17,9 @@ AI-based Shape Optimization Shu, Chang
 Design of Superconductive Tapes Valdes, Julio
 ## ai4d_core_06 
 Intelligent Design Guo, Hong Yu
-## ai4d_core_03 
+## ai4d_mat_03 
 Simulation & Design of Materials Tchagang, Alain
-## ai4d_core_04 
+## ai4d_mat_04 
 Spectroscopic Signatures Tamblyn, Isaac
 ## ai4d_photo-01a 
 Miniaturization HP Components Grinberg, Yuri
