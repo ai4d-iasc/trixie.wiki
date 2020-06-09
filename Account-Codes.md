@@ -1,3 +1,11 @@
+In order to run jobs on Trixie, users need to specify which SLURM Account Code should be used for billing. This is handled by adding a line in the SLURM submission script which identifies the account
+
+```
+SBATCH -a account_code
+```
+
+Users must be authorized to charge an account before they can use it. 
+
 # AI4Design
 ## ai4d_bio_01 
 AI for Drug Design, NRC-PI: Tchagang, Alain
