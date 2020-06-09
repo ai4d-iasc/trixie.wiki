@@ -1,4 +1,4 @@
-# Welcome to the trixie hpc configuration wiki.
+# Welcome to the trixie hpc configuration wiki
 
 # Getting an account
 
