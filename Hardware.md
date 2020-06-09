@@ -1,23 +1,31 @@
-Trixie is a GPU cluster consisting of 29 nodes, each with NVIDIA V100 GPU and a fast, Infiniband FDR Interconnect (is this correct)
+Trixie is a GPU cluster consisting of 36 nodes, each with NVIDIA V100 GPU a fast, Infiniband Interconnect, and a large 1 PB global filesysetm
 
-Accessible from the research (orange) networkCurrently in testing - onboarding of projects to start in Dec 2019Hardware and OS managed by NRC-KITS with NRC DT as the application maintainerRuns CentOS 7 as the base operating systemUses Slurm for job scheduling - https://slurm.schedmd.com/Type of GPUs: NVidia Tesla V100 - https://www.nvidia.com/en-us/data-center/tesla-v100/Nodes : 36 compute nodes, 2 head nodesEach compute node consists of:4 NVidia V100 GPUs2 Intel Xeon Gold 6130 CPU clocked at 2.1GHZ16 cores / CPU for 32 cores per node192 GB memoryEach head node consists of:2 Intel Xeon Gold 6130 CPU clocked at 2.1GHZ16 cores / CPU for 32 cores per node96 GB memory1 PB of GPFS storage
+# Operating system
+Runs CentOS 7
 
-# Headnode
-* RAM = 
-* 
+# Job scheduler
+https://slurm.schedmd.com
+(for example run scripts on Trixie see [[Running-jobs]])
 
+# Headnode (2 available)
+* processor_type = Intel Xeon Gold 6130 CPU clocked at 2.1GHZ 16 cores / CPU 
+* processors_per_node = 2
+* RAM = 96 GB memory 
 
-# Node profile
-* number of processors =
-* RAM = 
-* GPU = V100 with 32 GB 
-* nGPU = 
-local scratch size = 
+# Node Profile
+* processor_type = Intel Xeon Gold 6130 CPU clocked at 2.1GHZ 16 cores / CPU
+* processors_per_node = 2
+* RAM = 192 GB memory
+* GPU_type = NVidia V100 GPUs with 32 GB RAM / GPU
+* GPU_details = https://www.nvidia.com/en-us/data-center/tesla-v100/Nodes
+* GPU_per_node = 4
+* local scratch size = 
 
 # Filesystem
+* 1 PB of GPFS storage total, with the following mount points and quotas
 
 * /home/username
-User space. Not backed up
+User space. Not backed up. Soft quota 500 GB.
 
 * /project/PROGRAM/project_id
 Shared space for sharing files between users within a project. Each project has a default quota of 1 TB. If additional space is needed projects can make an official request. Space is not backed up.
