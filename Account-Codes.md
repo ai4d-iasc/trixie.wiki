@@ -38,10 +38,11 @@ AI-assisted Inverse Design Grinberg, Yuri
 
 # COVID
 
-# DT Digital Technologies 
+# DT Digital Technologies
+dt_nlp_01
 
 # SDT Security and Disruptive Technologies
-
+sdt_clean
 
 
 
