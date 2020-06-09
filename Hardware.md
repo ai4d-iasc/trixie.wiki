@@ -1,4 +1,4 @@
-Trixie is a GPU cluster consisting of 36 nodes, each with NVIDIA V100 GPU a fast, Infiniband Interconnect, and a large 1 PB global filesysetm
+Trixie is a GPU cluster consisting of 36 nodes, each with NVIDIA V100 GPU, a fast, Infiniband Interconnect, and a large 1 PB global filesystem
 
 # Operating system
 Runs CentOS 7
