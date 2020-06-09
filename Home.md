@@ -2,7 +2,7 @@
 
 # Getting an account
 
-Accounts can be obtained through the AI4D Program Manager, Kevin Thomson. They will email you a new user account form to collect your information
+Accounts can be obtained through the AI4D Program Director, Kevin Thomson. They will email you a new user account form to collect your information
 
 # Username and Password
 Your username and password are the same as your ORANGE RES account. 
