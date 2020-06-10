@@ -5,17 +5,17 @@ Software on Trixie is organized using the ``module`` service. Users can load, un
 If there is a piece of software you would like to use but it is not available from the list (and you can't figure out how to build it yourself in your home directory), you may create a request using the issues tab (https://github.com/ai4d-iasc/trixie/issues). Please do not create duplicate requests for software (but feel free to comment on a thread to ''upvote'' the priority list is clear.
 
 # Compilers
-gcc
-intel (not currently available, in procurement)
+* gcc
+* intel (not currently available, in procurement)
 # Numerical libraries
-intel-mkl (not currently available, in procurement)
+* intel-mkl (not currently available, in procurement)
 
 # Deep learning frameworks
-tensorflow
-pytorch
+* tensorflow
+* pytorch
 
 # Python
 
 # Scientific simulation software
-lumerical
+* lumerical
 
