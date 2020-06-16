@@ -8,42 +8,43 @@ Users must be authorized to charge an account before they can use it.
 
 # AI4Design
 ## ai4d-bio-01 
-AI for Drug Design, NRC-PI: Tchagang, Alain
+AI for Drug Design, NRC-PI:Tchagang, Alain
 ## ai4d-bio-02 
-Precision Discovery in Bio Sytems, NRC-PI:Shao, Xiaojian
+Precision Discovery in Bio Systems, NRC-PI:Shao, Xiaojian
 ## ai4d-bio-03 
-Multi-Targeted Therapeutics Fauteux, François
+Multi-Targeted Therapeutics, NRC-PI:Fauteux, François
 ## ai4d-bio-04a 
-Protein Design Drugs & Gene Paquet, Eric
+Protein Design Drugs & Gene, NRC-PI:Paquet, Eric
 ## ai4d-bio-04b 
-AI Simulation of Bio Systems Cuperlovic-Culf, Miroslav
+AI Simulation of Bio Systems, NRC-PI:Cuperlovic-Culf, Miroslav
 ## ai4d-bio-04c 
-Digital-Twining of Bioreactor Belacel, Nabil
+Digital-Twining of Bioreactor, NRC-PI:Belacel, Nabil
 ## ai4d-core-01 
-AI-based Shape Optimization Shu, Chang
+AI-based Shape Optimization, NRC-PI:Shu, Chang
 ## ai4d-core-05 
-Design of Superconductive Tapes Valdes, Julio
+Design of Superconductive Tapes, NRC-PI:Valdes, Julio
 ## ai4d-core-06 
-Intelligent Design Guo, Hong Yu
+Intelligent Design, NRC-PI:Guo, Hong Yu
 ## ai4d-mat-02
-Automated Material Synthesis using Deep Reinforcement Learning, Tamblyn, Isaac
+Automated Material Synthesis using Deep Reinforcement Learning, NRC-PI:Tamblyn, Isaac
 ## ai4d-mat-03 
-Simulation & Design of Materials Tchagang, Alain
+Simulation & Design of Materials, NRC-PI:Tchagang, Alain
 ## ai4d-mat-04 
-Spectroscopic Signatures Tamblyn, Isaac
+Spectroscopic Signatures, NRC-PI:Tamblyn, Isaac
 ## ai4d-photo-01a 
-Miniaturization HP Components Grinberg, Yuri
+Miniaturization HP Components, NRC-PI:Grinberg, Yuri
 ## ai4d-photo-01c 
-AI-assisted Inverse Design Grinberg, Yuri
+AI-assisted Inverse Design, NRC-PI:Grinberg, Yuri
 
 # COVID
 ## covid-01
-Ashkan Ebadi
+NRC-PI:Ebadi, Ashkan
 
 ## covid-02
-Pengcheng Xi
+NRC-PI:Xi, Pengchengi
 
 # DT Digital Technologies
+## Multilingual Text Processessing
 dt-mtp
 
 # SDT Security and Disruptive Technologies
