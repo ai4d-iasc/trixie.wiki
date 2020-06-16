@@ -44,11 +44,11 @@ NRC-PI:Ebadi, Ashkan
 NRC-PI:Xi, Pengchengi
 
 # DT Digital Technologies
-## Multilingual Text Processessing
-dt-mtp
+##dt-mtp
+Multilingual Text Processing
 
 # SDT Security and Disruptive Technologies
-sdt-clean
+##sdt-clean
 
 
 
