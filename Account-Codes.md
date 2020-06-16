@@ -7,42 +7,47 @@ SBATCH -a account_code
 Users must be authorized to charge an account before they can use it. 
 
 # AI4Design
-## ai4d_bio_01 
+## ai4d-bio-01 
 AI for Drug Design, NRC-PI: Tchagang, Alain
-## ai4d_bio_02 
+## ai4d-bio-02 
 Precision Discovery in Bio Sytems, NRC-PI:Shao, Xiaojian
-## ai4d_bio_03 
+## ai4d-bio-03 
 Multi-Targeted Therapeutics Fauteux, François
-## ai4d_bio_04a 
+## ai4d-bio-04a 
 Protein Design Drugs & Gene Paquet, Eric
-## ai4d_bio_04b 
+## ai4d-bio-04b 
 AI Simulation of Bio Systems Cuperlovic-Culf, Miroslav
-## ai4d_bio_04c 
+## ai4d-bio-04c 
 Digital-Twining of Bioreactor Belacel, Nabil
-## ai4d_core_01 
+## ai4d-core-01 
 AI-based Shape Optimization Shu, Chang
-## ai4d_core_05 
+## ai4d-core-05 
 Design of Superconductive Tapes Valdes, Julio
-## ai4d_core_06 
+## ai4d-core-06 
 Intelligent Design Guo, Hong Yu
-## ai4d_mat_02
+## ai4d-mat-02
 Automated Material Synthesis using Deep Reinforcement Learning, Tamblyn, Isaac
-## ai4d_mat_03 
+## ai4d-mat-03 
 Simulation & Design of Materials Tchagang, Alain
-## ai4d_mat_04 
+## ai4d-mat-04 
 Spectroscopic Signatures Tamblyn, Isaac
-## ai4d_photo-01a 
+## ai4d-photo-01a 
 Miniaturization HP Components Grinberg, Yuri
-## ai4d_photo-01c 
+## ai4d-photo-01c 
 AI-assisted Inverse Design Grinberg, Yuri
 
 # COVID
+## covid-01
+Ashkan Ebadi
+
+## covid-02
+Pengcheng Xi
 
 # DT Digital Technologies
-dt_nlp_01
+dt-mtp
 
 # SDT Security and Disruptive Technologies
-sdt_clean
+sdt-clean
 
 
 
