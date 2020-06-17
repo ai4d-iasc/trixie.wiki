@@ -19,3 +19,7 @@ In order for a job to run on Trixie, it must be "billed" against an approved pro
 
 See here for the [[Account Codes]]
 
+More jobs examples:
+* [[jobs-conda-pytorch]]
+
+
