@@ -38,10 +38,7 @@ AI-assisted Inverse Design, NRC-PI:Grinberg, Yuri
 
 # COVID
 ## covid-01
-NRC-PI:Ebadi, Ashkan
-
-## covid-02
-NRC-PI:Xi, Pengchengi
+NRC-PI:Ebadi, Ashkan; Xi, Pengchengi
 
 # DT Digital Technologies
 ## dt-mtp
