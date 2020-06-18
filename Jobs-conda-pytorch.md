@@ -5,9 +5,12 @@ Either run from the command line or create pytorchconda-environment.sh and run i
 
 ```bash
 #!/bin/bash
-module load miniconda-4.7.12.1-gcc-9.2.0-j2idqxp
+# load the miniconda module
+module load miniconda3-4.7.12.1-gcc-9.2.0-j2idqxp
+# create a conda environment with python 3.7 named pytorch
 conda create –name pytorch python=3.7
 conda activate pytorch
+# install pytorch dependencies via conda
 conda install pytorch torchvision cudatoolkit=10.1 -c py
 ```
 
