@@ -1,5 +1,9 @@
 # Welcome to the trixie hpc configuration wiki
 
+# Trixie - not just an GPU Cluster
+
+The name for this AI GPU cluster comes from a very inspirational women [Beatrice "Trixie" Helen Worsley](https://en.wikipedia.org/wiki/Beatrice_Worsley) who helped shape the state of computer science in Canada and abroad. She even worked briefly for the National Research Council of Canada in the late forties.
+
 # Trixie availability
 
 Trixie is designated for collaborative research in support of the NRC AI4D Challenge Program.  It is also available for the NRC Pandemic Response (COVID) Challenge Program and some other internal NRC research initiatives on a prioritized basis.  Access is managed via projects where project participants who need access to Trixie (internal and external to NRC) are specified as part of the Trixie access request.  NRC participants must be employees of NRC or NRC volunteer visitors with current agreements at NRC.  External users must be a principle investigator (PI) named in a grant, contribution and/or collaborative agreement with NRC, or be a student, post doc, or research associate directly supervised by that PI.
