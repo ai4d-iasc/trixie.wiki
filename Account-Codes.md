@@ -1,7 +1,7 @@
 In order to run jobs on Trixie, users need to specify which SLURM Account Code should be used for billing. This is handled by adding a line in the SLURM submission script which identifies the account
 
 ```
-SBATCH -a account_code
+SBATCH --account=account_code
 ```
 
 Users must be authorized to charge an account before they can use it. 
