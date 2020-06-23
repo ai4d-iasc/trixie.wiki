@@ -12,7 +12,7 @@ Trixie access requests can be completed by the NRC PI in consultation with their
 
 The access request form will be made available via this wiki in the near future.  In the meantime, the form can be requested from the AI4D program director, Kevin Thomson.
 
-# Conditions of use
+# NRC Authorized Users Only - Utilisateurs autorisés du CNRC seulement
 
 Access to the National Research Council of Canada Information Technology (IT) systems and resources by employees and any other person must be authorized. All users shall comply with the NRC Policy on Acceptable Network and Device Use ([PANDU](https://drive.google.com/file/d/1b7bqmdphgA9aB56kxB0_E0H-5JXsS7dH/view?usp=sharing)). All activities done using these systems and resources are subject to monitoring.
 
@@ -32,6 +32,11 @@ Tel: 1-855-998-0333
 
 NRC.ClientServiceCentre-Centredeservicesalaclientele.CNRC@nrc-cnrc.gc.ca
 
+# Policy on acceptable network and device use (PANDU) -  Politique sur l'utilisation acceptable des dispositifs et des réseaux (PUADR)
+
+[PANDU](https://drive.google.com/file/d/1b7bqmdphgA9aB56kxB0_E0H-5JXsS7dH/view?usp=sharing)
+
+[PUADR](https://drive.google.com/file/d/1ddNvXuF1uZd9lPDxLJE6IekMuPEoypcP/view?usp=sharing)
 
 # Getting an account
 
