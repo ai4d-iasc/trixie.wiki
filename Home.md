@@ -23,18 +23,11 @@ NOTICE: Anyone using these systems and resources by their access consents to suc
 Les employés du Conseil national de recherches du Canada (CNRC) et autres utilisateurs qui accèdent aux systèmes et aux ressources infotechnologiques du CNRC doivent être autorisés à le faire. Ils doivent en outre respecter la Politique sur l’utilisation acceptable des dispositifs et des réseaux ([PUADR](https://drive.google.com/file/d/1ddNvXuF1uZd9lPDxLJE6IekMuPEoypcP/view?usp=sharing)) du CNRC. Toute utilisation des systèmes et ressources peut faire l’objet d’une surveillance.
 AVIS : Quiconque utilise les systèmes et ressources infotechnologiques du CNRC consent par le fait même à faire l’objet d’une surveillance et atteste avoir pris connaissance de ses responsabilités en vertu de la PUADR. Toute utilisation non autorisée du matériel ou tout manquement à la PUADR pourrait entraîner des mesures disciplinaires, voire une poursuite au criminel.
 
-***
-Client Service Centre / Centre de services à la clientèle
-
-Tel: 613-990-0333
-
-Tel: 1-855-998-0333
-
-NRC.ClientServiceCentre-Centredeservicesalaclientele.CNRC@nrc-cnrc.gc.ca
-
-# Policy on acceptable network and device use (PANDU) -  Politique sur l'utilisation acceptable des dispositifs et des réseaux (PUADR)
+# Policy on acceptable network and device use (PANDU)
 
 [PANDU](https://drive.google.com/file/d/1b7bqmdphgA9aB56kxB0_E0H-5JXsS7dH/view?usp=sharing)
+
+# Politique sur l'utilisation acceptable des dispositifs et des réseaux (PUADR)
 
 [PUADR](https://drive.google.com/file/d/1ddNvXuF1uZd9lPDxLJE6IekMuPEoypcP/view?usp=sharing)
 
