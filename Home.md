@@ -25,8 +25,11 @@ AVIS : Quiconque utilise les systèmes et ressources infotechnologiques du CNRC 
 
 ***
 Client Service Centre / Centre de services à la clientèle
+
 Tel: 613-990-0333
+
 Tel: 1-855-998-0333
+
 NRC.ClientServiceCentre-Centredeservicesalaclientele.CNRC@nrc-cnrc.gc.ca
 
 
