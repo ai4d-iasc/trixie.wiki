@@ -25,9 +25,13 @@ AVIS : Quiconque utilise les systèmes et ressources infotechnologiques du CNRC 
 
 # Policy on acceptable network and device use (PANDU)
 
+All users shall comply with the NRC Policy on Acceptable Network and Device Use (PANDU)
+
 [PANDU](https://drive.google.com/file/d/1b7bqmdphgA9aB56kxB0_E0H-5JXsS7dH/view?usp=sharing)
 
 # Politique sur l'utilisation acceptable des dispositifs et des réseaux (PUADR)
+
+Tous les utilisateurs doivent respecter la Politique sur l’utilisation acceptable des dispositifs et des réseaux (PUADR)
 
 [PUADR](https://drive.google.com/file/d/1ddNvXuF1uZd9lPDxLJE6IekMuPEoypcP/view?usp=sharing)
 
