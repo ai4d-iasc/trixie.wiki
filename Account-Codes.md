@@ -40,12 +40,16 @@ AI-assisted Inverse Design, NRC-PI:Grinberg, Yuri
 ## covid-01
 NRC-PI:Ebadi, Ashkan; Xi, Pengchengi
 
-# DT Digital Technologies
+# DT Digital Technologies / Technologies Numériques
 ## dt-mtp
 Multilingual Text Processing
 
-# SDT Security and Disruptive Technologies
+## dt-dscs
+Data Science for Complex Systems / Science des Données pour les Systèmes Complexes 
+
+# SDT Security and Disruptive Technologies / Technologies de sécurité et de rupture 
 ## sdt-clean
+Computational Laboratory for Energy And Nanoscience
 
 
 
