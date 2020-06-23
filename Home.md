@@ -12,6 +12,24 @@ Trixie access requests can be completed by the NRC PI in consultation with their
 
 The access request form will be made available via this wiki in the near future.  In the meantime, the form can be requested from the AI4D program director, Kevin Thomson.
 
+# Conditions of use
+
+Access to the National Research Council of Canada Information Technology (IT) systems and resources by employees and any other person must be authorized. All users shall comply with the NRC Policy on Acceptable Network and Device Use ([PANDU](https://drive.google.com/file/d/1b7bqmdphgA9aB56kxB0_E0H-5JXsS7dH/view?usp=sharing)). All activities done using these systems and resources are subject to monitoring.
+
+NOTICE: Anyone using these systems and resources by their access consents to such monitoring, and has read and understands the responsibilities outlined within the PANDU. Unauthorized use and PANDU violations may result in disciplinary action and/or criminal prosecution.
+
+***
+
+Les employés du Conseil national de recherches du Canada (CNRC) et autres utilisateurs qui accèdent aux systèmes et aux ressources infotechnologiques du CNRC doivent être autorisés à le faire. Ils doivent en outre respecter la Politique sur l’utilisation acceptable des dispositifs et des réseaux ([PUADR](https://drive.google.com/file/d/1ddNvXuF1uZd9lPDxLJE6IekMuPEoypcP/view?usp=sharing)) du CNRC. Toute utilisation des systèmes et ressources peut faire l’objet d’une surveillance.
+AVIS : Quiconque utilise les systèmes et ressources infotechnologiques du CNRC consent par le fait même à faire l’objet d’une surveillance et atteste avoir pris connaissance de ses responsabilités en vertu de la PUADR. Toute utilisation non autorisée du matériel ou tout manquement à la PUADR pourrait entraîner des mesures disciplinaires, voire une poursuite au criminel.
+
+***
+Client Service Centre / Centre de services à la clientèle
+Tel: 613-990-0333
+Tel: 1-855-998-0333
+NRC.ClientServiceCentre-Centredeservicesalaclientele.CNRC@nrc-cnrc.gc.ca
+
+
 # Getting an account
 
 Accounts will be generated as required based on approved Trixie access request forms.  If you have an approved access request, but have not received account information, you can contact the AI4D Program Director, Kevin Thomson for assistance.
