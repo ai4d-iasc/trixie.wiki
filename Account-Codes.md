@@ -42,7 +42,7 @@ NRC-PI:Ebadi, Ashkan; Xi, Pengchengi
 
 # DT Digital Technologies / Technologies Numériques
 ## dt-mtp
-Multilingual Text Processing
+Multilingual Text Processing / Traitement Multilingue de Texte 
 
 ## dt-dscs
 Data Science for Complex Systems / Science des Données pour les Systèmes Complexes 
