@@ -38,8 +38,7 @@ mkdir $MY_PROJECT_ROOT/jobs
 #SBATCH --account=covid-01
 #SBATCH --partition=TrixieMain
 #SBATCH --time=04:00:00 ####MAXIMUM 48:00:00 on Trixie
-#SBATCH --job-name=My_Awesome_Jupyter.cpu ####Try to be a bit descriptive or use the comment if you prefer shorter job
-names
+#SBATCH --job-name=My_Awesome_Jupyter.cpu ####Try to be a bit descriptive or use the comment if you prefer shorter job names
 ##SBATCH --comment="Comment on job" ####Optional comment
 #SBATCH --mem=5G
 #SBATCH --nodes=1
@@ -65,8 +64,7 @@ jupyter-lab --ip=*
 #SBATCH --partition=TrixieMain
 #SBATCH --gres=gpu:1
 #SBATCH --time=04:00:00 ####MAXIMUM 48:00:00 on Trixie
-#SBATCH --job-name=My_Awesome_Jupyter.gpu ####Try to be a bit descriptive or use the comment if you prefer shorter job
-names
+#SBATCH --job-name=My_Awesome_Jupyter.gpu ####Try to be a bit descriptive or use the comment if you prefer shorter job names
 ##SBATCH --comment="Comment on job" ####Optional comment
 #SBATCH --mem=5G
 #SBATCH --nodes=1
