@@ -43,19 +43,11 @@ Accounts will be generated as required based on approved Trixie access request f
 Your username and password are the same as your ORANGE RES account. 
 
 # Connecting to the machine
-* From within NRC, NRC Researchers can connect directly
-    - From the Black Network via ssh, IP address is 167.37.166.96
-    - From the Orange Network via ssh, IP address is 167.37.166.96
-
-
-* From outside NRC, NRC researchers must first connect to the VPN, then ssh to a jump server, and then on to Trixie
-    - Black VPN --> Jump server (167.37.161.65) --> Trixie (167.37.166.96)
-    - Orange VPN --> Jump server (167.37.161.65) --> Trixie (167.37.166.96)
-
-Multiple ssh sessions can be performed in a single command when available using the SSH jump server optionExternal 
-
-* From outside NRC for External Collaborators
-    - There is currently no access
+The connection path will vary depending from which network you are trying to access.
+ 
+* From Black (wired or over VPN) users can connect directly using the host name: trixie.res.nrc.gc.ca
+* From Orange (wired or over VPN) users can connect using the host name: nrc-3032393r.res.nrc.gc.ca 
+* :no_entry: From outside NRC for External Collaborators, there is currently no access
 
 # Running jobs
 Jobs on Trixie must be run via the job scheduler. Do NOT run jobs on the headnode. Users who run on the head node risk account suspension. [[Running jobs]]
