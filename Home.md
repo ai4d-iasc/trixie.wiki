@@ -45,8 +45,7 @@ Your username and password are the same as your ORANGE RES account.
 # Connecting to the machine
 The connection path will vary depending from which network you are trying to access.
  
-* From Black (wired or over VPN) users can connect directly using the host name: trixie.res.nrc.gc.ca
-* From Orange (wired or over VPN) users can connect using the host name: nrc-3032393r.res.nrc.gc.ca 
+* From Black and Orange (wired or over VPN) users can connect directly using the host name: trixie.res.nrc.gc.ca
 * :no_entry: From outside NRC for External Collaborators, there is currently no access
 
 # Running jobs
