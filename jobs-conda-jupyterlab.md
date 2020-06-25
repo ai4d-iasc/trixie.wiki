@@ -35,7 +35,7 @@ mkdir $MY_PROJECT_ROOT/jobs
 ### example of a $MY_PROJECT_ROOT/jobs/jupyter-cpu.job file
 ```bash
 #!/bin/bash -l
-#SBATCH --account=covid-01
+###SBATCH --account=covid-01  ###(to run and account against a specific project code)
 #SBATCH --partition=TrixieMain
 #SBATCH --time=04:00:00 ####MAXIMUM 48:00:00 on Trixie
 #SBATCH --job-name=My_Awesome_Jupyter.cpu ####Try to be a bit descriptive or use the comment if you prefer shorter job names
@@ -60,7 +60,7 @@ jupyter-lab --ip=*
 ### example of a $MY_PROJECT_ROOT/jobs/jupyter-gpu.job file
 ```bash
 #!/bin/bash -l
-#SBATCH --account=covid-01
+###SBATCH --account=covid-01  ###(to run and account against a specific project code)
 #SBATCH --partition=TrixieMain
 #SBATCH --gres=gpu:1
 #SBATCH --time=04:00:00 ####MAXIMUM 48:00:00 on Trixie
