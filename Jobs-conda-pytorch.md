@@ -6,12 +6,12 @@ Either run from the command line or create pytorchconda-environment.sh and run i
 ```bash
 #!/bin/bash
 # load the miniconda module
-module load miniconda3-4.7.12.1-gcc-9.2.0-j2idqxp
+module load miniconda3-4.8.2-gcc-9.2.0-sbqd2xu
 # create a conda environment with python 3.7 named pytorch
-conda create –name pytorch python=3.7
-conda activate pytorch
+conda create --name pytorch python=3.7
+source activate pytorch
 # install pytorch dependencies via conda
-conda install pytorch torchvision cudatoolkit=10.1 -c py
+conda install pytorch torchvision cudatoolkit=10.1 -c pytorch
 ```
 
 ### 2. Create a test pytorch python script: testtorch.py
@@ -40,7 +40,7 @@ hostname
 /usr/bin/nvidia-smi
 
 # Load the miniconda module on the compute node
-module load miniconda-3-4.7.12.1-gcc-9.2.0-j2idqxp
+module load miniconda3-4.8.2-gcc-9.2.0-sbqd2xu
 # Activate the conda pytorch environment created in step 1
 source activate pytorch
 # Launch our test pytorch python file
