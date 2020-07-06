@@ -18,7 +18,7 @@ conda install pytorch torchvision cudatoolkit=10.1 -c pytorch
 
 ```python
 import torch
-print('GPU available:', torch.cuda_is_available())
+print('GPU available:', torch.cuda.is_available())
 ```
 
 ### 3. Create a job submission script: testpytorch.sh
