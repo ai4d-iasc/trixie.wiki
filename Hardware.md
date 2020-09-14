@@ -29,11 +29,11 @@ https://slurm.schedmd.com
 * /home/username
 User space. Not backed up. Soft quota 500 GB.
 
-* /project/PROGRAM/project_id
+* /gpfs/projects/PROGRAM/project_id
 Shared space for sharing files between users within a project. Each project has a default quota of 1 TB. If additional space is needed projects can make an official request. Space is not backed up.
 
-* /scratch/username
-User controlled space for running jobs. Not backed up. Subject to [[Purge policy]]
+* /gpfs/scratch/
+User controlled scratch space for running jobs. Not backed up. Subject to [[Purge policy]]
 
 
 
