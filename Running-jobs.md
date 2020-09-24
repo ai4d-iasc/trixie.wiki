@@ -22,5 +22,6 @@ See here for the [[Account Codes]]
 More jobs examples:
 * [[jobs-conda-pytorch]]
 * [[jobs-conda-jupyterlab]]
+* [[jobs-conda-RAPIDS]]
 
 
