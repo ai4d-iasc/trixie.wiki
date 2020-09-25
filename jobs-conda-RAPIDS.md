@@ -1,6 +1,6 @@
 This examples will show you how to setup and prepare an environment for RAPID jobs using conda on Trixie:
 
-### 1. Create a rapids miniconda environment. Copy and paste the next 3 sections execute individually:
+### 1. Create a rapids miniconda environment. Copy and paste the next 3 sections in a terminal. Execute individually:
 
 
 ```bash
