@@ -30,8 +30,8 @@ print('GPU available:', torch.cuda.is_available())
 #SBATCH --partition=TrixieMain
 # Add your project account code using -A or --account
 #SBATCH --account ai4d
-# Specify the time allocated to the job. Max 48 hours on TrixieMain.
-#SBATCH --time=2-00:00:00
+# Specify the time allocated to the job. Max 12 hours on TrixieMain queue.
+#SBATCH --time=12:00:00
 # Request GPUs for the job. In this case 4 GPUs
 #SBATCH --gres=gpu:4
 # Print out the hostname that the jobs is running on
