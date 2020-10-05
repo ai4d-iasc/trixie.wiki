@@ -1,4 +1,5 @@
-Trixie use the slurm scheduler to manage jobs
+Trixie use the slurm scheduler to manage jobs.
+Compute Canada has a very good guide for using slurm to submit jobs to a cluster most of which is applicable for Trixie: https://docs.computecanada.ca/wiki/Running_jobs 
 
 Here is a simple job which runs the python code hello.py
 
