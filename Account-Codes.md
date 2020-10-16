@@ -41,11 +41,18 @@ AI-assisted Inverse Design, NRC-PI:Grinberg, Yuri
 NRC-PI:Ebadi, Ashkan; Xi, Pengchengi
 
 # DT Digital Technologies / Technologies Numériques
-## dt-mtp
-Multilingual Text Processing / Traitement Multilingue de Texte 
+
+## dt-dac
+Data Analytics Centre / Données Analytiques
 
 ## dt-dscs
 Data Science for Complex Systems / Science des Données pour les Systèmes Complexes 
+
+## dt-mtp
+Multilingual Text Processing / Traitement Multilingue de Texte 
+
+## dt-ta
+Text Analytics / Analyse de textes
 
 # SDT Security and Disruptive Technologies / Technologies de sécurité et de rupture 
 ## sdt-clean
