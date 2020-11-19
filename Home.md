@@ -46,10 +46,10 @@ Your username and password are the same as your ORANGE RES account.
 The connection path will vary depending from which network you are trying to access.
  
 * From Black and Orange (wired or over VPN) users can connect directly using the host name: trixie.res.nrc.gc.ca
-* :no_entry: From outside NRC for External Collaborators, there is currently no access
+* Non-NRC collaborators can access Trixie via a bastion host. Please speak to your NRC contact to get access and additional details.
 
 # Running jobs
-Jobs on Trixie must be run via the job scheduler. Do NOT run jobs on the headnode. Users who run on the head node risk account suspension. [[Running jobs]]
+Jobs on Trixie must be run via the SLURM job scheduler. Do NOT run jobs on the headnode. Users who run on the head node risk account suspension. [[Running jobs]]
 
 # Description of the cluster
 [[Hardware]]
