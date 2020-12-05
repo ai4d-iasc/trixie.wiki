@@ -17,11 +17,10 @@ If there is a piece of software you would like to use but it is not available fr
 # Python
 * system python
 * CC stack python (now default):
- - virtualenvs
-* Anaconda (miniconda)
-  - System-wide Anaconda
-  - System-wide miniconda3 (/opt/AI/miniconda3 - not in use)
-  - User miniconda
+    * virtualenvs
+* Anaconda, miniconda:
+    * System-wide Anaconda
+    * User miniconda
 
 # Scientific simulation software
 * [abinit](jobs-abinit)
