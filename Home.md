@@ -45,8 +45,11 @@ Your username and password are the same as your ORANGE RES account.
 # Connecting to the machine
 The connection path will vary depending from which network you are trying to access.
  
-* From Black and Orange (wired or over VPN) users can connect directly using the host name: trixie.res.nrc.gc.ca
+* From Black and Orange (wired or over 2 Factor VPN) users can connect directly via SSH using the host name: trixie.res.nrc.gc.ca
 * Non-NRC collaborators can access Trixie via a bastion host. Please speak to your NRC contact to get access and additional details.
+
+# File Transfers
+
 
 # Running jobs
 Jobs on Trixie must be run via the SLURM job scheduler. Do NOT run jobs on the headnode. Users who run on the head node risk account suspension. [[Running jobs]]
