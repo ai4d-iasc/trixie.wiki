@@ -1,6 +1,6 @@
 This examples will show you how to setup and prepare an environment for Python tensoflow jobs using virtualenv on Trixie:
 
-### 1. Create a pytorch miniconda environment:
+### 1. Create a python virtual environment:
 Either run from the command line or create tf-py37-environment.sh and run it:
 
 file: tf-py37-environment.sh:
@@ -47,7 +47,7 @@ NOTE: with virtualenv it is still first necessary (upon login/beginning
 of scripts) to ```module load``` for the python version, if it differs from
 defaults already loaded (in output of: ```module list```).
 
-### 2. Create a test pytorch python script
+### 2. Create a test python virtualenv script
 
 test-tf-py37.py:
 ```python
