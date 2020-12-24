@@ -17,7 +17,7 @@ If there is a piece of software you would like to use but it is not available fr
 # Python
 * system python
 * CC stack python (now default):
-    * virtualenvs
+    * [virtualenvs](jobs-python-virtualenv)
 * Anaconda, miniconda:
     * System-wide Anaconda
     * User miniconda
