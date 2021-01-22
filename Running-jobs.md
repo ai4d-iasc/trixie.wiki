@@ -8,13 +8,21 @@ Contents of hello.py
 print('Hello world')
 ```
 
+Contents of hello-job.sh
 ```
 #!/bin/bash
 #SBATCH -J helloworld
 
-module load conda
+module load miniconda3-4.8.2-gcc-9.2.0-sbqd2xu
 srun python ~/hello.py
 ```
+
+Submit job:
+```
+sbatch ./hello-job.sh
+```
+Output will be located in slurm-<jobid>.out
+
 
 In order for a job to run on Trixie, it must be "billed" against an approved project. Users are able to charge different projects depending on what their activity is for.
 
