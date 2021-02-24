@@ -64,4 +64,4 @@ Jobs on Trixie must be run via the SLURM job scheduler. Do NOT run jobs on the h
 
 
 # pytorch.distributed
-[[SLURM & pytorch distributed & Multiple Nodes]]
+[[SLURM, pytorch distributed and Multiple Nodes]]
