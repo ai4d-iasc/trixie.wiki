@@ -42,7 +42,7 @@ b.	To copy a file from trixie to your local machine, you basically reverse the a
 c.	To copy an entire directory instead of just a file, please use the –r option (for recursive) to the pscp command
 ```pscp –r myWorkFilesDir Trixie-pscp:/home/admin.john.doe```
 
-# Copy Files to a Project Folder
+### Copy Files to a Project Folder
 Shared project work and files should be placed in the shared project location under the following folder hierarchy
 ```/gpfs/projects/<project-group>/```
 Where project-group is the name of your project group – for example, AI4D or COVID.
