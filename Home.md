@@ -50,7 +50,7 @@ The connection path will vary depending from which network you are trying to acc
 * From Black and Orange (wired or over 2 Factor VPN) users can connect directly via SSH using the host name: trixie.res.nrc.gc.ca
 * Non-NRC collaborators can access Trixie via a bastion host. Please speak to your NRC contact to get access and additional details.
 
-# File Transfers
+# [[File Transfers]]
 
 
 # Running jobs
