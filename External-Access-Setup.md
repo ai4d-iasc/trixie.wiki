@@ -110,4 +110,8 @@ If you get locked out of your account due to an expired password for any account
 1. You will be prompted for your original (or current) password first and then you will be prompted to enter your new password twice. You should see a message similar to the one below – remember to enter your original password first.
 
    [[images/login6.png]]
- 
+
+# Related Topics
+[[External Access Advanced Configuration]]
+
+[[File Transfers]]
