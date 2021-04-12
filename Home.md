@@ -48,7 +48,7 @@ Your username and password are the same as your ORANGE RES account.
 The connection path will vary depending from which network you are trying to access.
  
 * From Black and Orange (wired or over 2 Factor VPN) users can connect directly via SSH using the host name: trixie.res.nrc.gc.ca
-* Non-NRC collaborators can access Trixie via a bastion host. Please speak to your NRC contact to get access and additional details.
+* Non-NRC collaborators can access Trixie via a bastion host. Please speak to your NRC contact to get access and additional details. Once you receive your access credentials please see [[these setup instructions | External Access Setup]] to configure your local computer to access Trixie.
 
 # [[File Transfers]]
 
