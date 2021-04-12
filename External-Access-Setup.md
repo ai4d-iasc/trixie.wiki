@@ -8,7 +8,7 @@ Once granted access, you will have two sets of credentials issued to access the 
 
 | Account | Purpose | User name format (example: John Doe) |
 | ------- | ------- | ------------------------------------ |
-| **PUB** |	Provides access to the external bastion host and used for the LoginTC second factor authentication | A combination of your first and last name. E.g.: john.doe@pub |
+| **PUB** |	Provides access to the external bastion host and used for the *LoginTC* second factor authentication | A combination of your first and last name. E.g.: john.doe@pub |
 | **Trixie System**	| Provides access to Trixie | admin.firstname.lastname E.g.: admin.john.doe |
 
 Your NRC contact, or an NRC system administrator, will provide you with the PUB and Admin user names and passwords that you require to access the NRC systems. Note that on first login, you will be required to change your password. Be careful as well as the first prompt asks for a confirmation of your existing password prior to requesting a new one.
@@ -17,8 +17,8 @@ Your NRC contact, or an NRC system administrator, will provide you with the PUB 
 
 Please ensure that the following initial configuration has been implemented.
 
-* Upon user creation, you will receive an email to setup and initialize the LoginTC application (for iOS, Android, or the Chrome web browser) which is used as a second factor authentication into Trixie
-* Set up LoginTC using the directions provided to you by email
+* Upon user creation, you will receive an email to setup and initialize the *LoginTC* application (for iOS, Android, or the Chrome web browser) which is used as a second factor authentication into Trixie
+* Set up *LoginTC* using the directions provided to you by email
 
 # Accessing Trixie with LoginTC 2-Factor Authentication
 
