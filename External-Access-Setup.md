@@ -111,6 +111,8 @@ If you get locked out of your account due to an expired password for any account
 
    [[images/login6.png]]
 
+1. The system will automatically log you out, thus, you will need to login again using your new password
+
 # Related Topics
 [[External Access Advanced Configuration]]
 
