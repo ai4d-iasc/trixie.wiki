@@ -60,3 +60,8 @@ Once the settings have been saved, you can double click on the name in the list 
 1. *LoginTC* prompt – enter 1
 1. Prompt for your **PUB** password
 1. Prompt for your **RES** admin password
+
+# Related Topics
+[[External Access Setup]]
+
+[[File Transfers]]
