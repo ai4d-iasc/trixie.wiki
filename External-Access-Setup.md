@@ -22,7 +22,7 @@ Please ensure that the following initial configuration has been implemented.
 
 # Accessing Trixie with LoginTC 2-Factor Authentication
 
-In order to access trixie, you will need to use an SSH client. Please note that you cannot access trixie using a web browser. On Mac OSX and Linux, SSH is installed by default. On Windows you will need to install Putty if it is not installed already. You can download Putty from the following website:
+In order to access Trixie, you will need to use an SSH client. Please note that you cannot access Trixie using a web browser. On Mac OSX and Linux, SSH is installed by default. On Windows you will need to install Putty if it is not installed already. You can download Putty from the following website:
 
 https://www.putty.org/
 
@@ -49,11 +49,11 @@ Once the settings have been saved, you can double click on the name in the list 
 
 ## Logging in for the First Time
 
-When you login for the first time you will be forced to change your password for both your **Pub** account and your trixie **admin** account. Please note that when you do this, you will **be prompted for your original (or current) password first** and then you will be prompted to enter your new password twice.
+When you login for the first time you will be forced to change your password for both your **Pub** account and your Trixie **admin** account. Please note that when you do this, you will **be prompted for your original (or current) password first** and then you will be prompted to enter your new password twice.
 
 In the following procedure, the information printed in the images may not be the same as what you will see when you login. However the steps will be the same.
 
-Please perform the following steps to access trixie.
+Please perform the following steps to access Trixie.
 1. When you login using one of the methods above, you will be prompted to authenticate with your *LoginTC* application. The message should appear as follows:
 
    [[images/trixie-putty-loginTC.png]]
@@ -72,7 +72,7 @@ Please perform the following steps to access trixie.
 
    [[images/login4.png]]
 
-1. You will need to login to trixie next. From the bash prompt, use SSH to log into ```trixie.res.nrc.gc.ca``` with your trixie **admin.<firstname.lastname>** account and password with a similar command as the following.
+1. You will need to login to Trixie next. From the bash prompt, use SSH to log into ```trixie.res.nrc.gc.ca``` with your Trixie **admin.<firstname.lastname>** account and password with a similar command as the following.
 
    ```ssh -l admin.<firstname.lastname>@trixie.res.nrc.gc.ca```
 
@@ -80,12 +80,12 @@ Please perform the following steps to access trixie.
 
    [[images/login2.png]]
 
-1. You will be prompted to enter your trixie **admin** account password and then you will be forced to change your password. You should see a message similar to the one below – remember to enter your original password first.
+1. You will be prompted to enter your Trixie **admin** account password and then you will be forced to change your password. You should see a message similar to the one below – remember to enter your original password first.
 
    [[images/login3.png]]
 
 1. The system will automatically log you out, thus, you will need to login again using your new password
-1. Once you have successfully logged in, you will be logged into trixie – your screen should look similar to the following
+1. Once you have successfully logged in, you will be logged into Trixie – your screen should look similar to the following
 
    [[images/login5.png]]
 
