@@ -2,6 +2,8 @@
 
 To ease usage of the bastion host to easily connect to Trixie, there are some steps which can be taken, especially making use of the SSH **ProxyJump** and **ControlMaster** parameters. Basically, you need to configure SSH to automatically connect with the Trixie server using the bastion host as a connector between your local computer and the Trixie server.
 
+**Important Note:** Before proceeding with this configuration, please ensure that you have performed the [[external access setup | External Access Setup]] procedure.
+
 # Mac OSX / Linux
 
 To configure SSH to automatically connect to the Trixie server, please open your ```.ssh/config``` file with your preferred text editor and add the following lines on your local machine – not the servers – while substituting your given usernames in the **User** directive. You will also need to create the folder ```.ssh/sockets``` to complete the configuration.
