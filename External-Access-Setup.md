@@ -93,7 +93,7 @@ After successful authentication, you should see the Trixie cluster login banner 
 
 Note that you will be placed in your home directory which only you have access to. For more information on the cluster and its usage, please see:
 
-https://github.com/ai4d-iasc/trixie/wiki
+[[Wiki home|Home]]
 
 # Changing passwords
 
