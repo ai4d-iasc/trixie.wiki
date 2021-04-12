@@ -91,9 +91,9 @@ Please perform the following steps to access trixie.
 
 After successful authentication, you should see the Trixie cluster login banner with terms and be placed in a shell in your home directory on the cluster, similar to the image above. 
 
-Note that you will be placed in your home directory which only you have access to. For more information on the cluster and its usage, please see:
+Note that you will be placed in your home directory which only you have access to. For more information on the cluster and its usage, please see the:
 
-[[Wiki home|Home]]
+[[Wiki home page | Home]]
 
 # Changing passwords
 
