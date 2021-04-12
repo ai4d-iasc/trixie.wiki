@@ -152,7 +152,7 @@ To copy files to a project folder you should create a folder under the project d
     
 1. Copy the files to your new project directory
 
-       ```cp dataset1.dat dataset2.dat /gpfs/projects/AI4D/bio-01/doej```
+      ```cp dataset1.dat dataset2.dat /gpfs/projects/AI4D/bio-01/doej```
 
 # Related Topics
 [[External Access Setup]]
