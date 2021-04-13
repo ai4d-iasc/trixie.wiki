@@ -11,7 +11,7 @@ Once granted access, you will have two sets of credentials issued to access the 
 | **PUB** |	Provides access to the external bastion host and used for the *LoginTC* second factor authentication | A combination of your first and last name. E.g.: john.doe@pub |
 | **Trixie System**	| Provides access to Trixie | admin.firstname.lastname E.g.: admin.john.doe |
 
-Your NRC contact, or an NRC system administrator, will provide you with the PUB and Admin user names and passwords that you require to access the NRC systems. Note that on first login, you will be required to change your password. Be careful as well as the first prompt asks for a confirmation of your existing password prior to requesting a new one.
+Your NRC contact, or an NRC system administrator, will provide you with the PUB and Admin user names and passwords that you require to access the NRC systems. Note that on first login, you will be required to change your password. Please note: during the password change, the first prompt asks for a confirmation of your existing password prior to requesting a new one.
 
 # Before You Begin
 
