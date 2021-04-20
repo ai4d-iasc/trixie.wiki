@@ -13,9 +13,9 @@ Once granted access, you will have two sets of credentials issued to access the 
 
 Your NRC contact, or an NRC system administrator, will provide you with the PUB and Admin user names and passwords that you require to access the NRC systems. Note that on first login, you will be required to change your password. Please note: during the password change, the first prompt asks for a confirmation of your existing password prior to requesting a new one.
 
-# Before You Begin
+# LoginTC Application Setup
 
-Please ensure that the following initial configuration has been implemented.
+Before you attempt your first login, the following initial installation and configuration of LoginTC must be implemented.
 
 * Upon user creation, you will receive an email to setup and initialize the *LoginTC* application (for iOS, Android, or the Chrome web browser) which is used as a second factor authentication into Trixie
 * Set up *LoginTC* using the directions provided to you by email
