@@ -98,7 +98,7 @@ To copy an entire directory instead of just a file, please use the **–r** opti
 
 ##  Login to Trixie From Second Cluster
 
-This procedure requires that there is an open network flow from the second HPC cluster to Trixie. If this is the case, then files can be copied between Trixie and the second HPC cluster. As is suggested, you will need to login to the second HPC cluster first, and then from the cluster login, login to Trixie.
+This procedure requires that there is an open network flow from the second HPC cluster to Trixie. If this is the case, then files can be copied between Trixie and the second HPC cluster via the Bastion Host, but without flowing through your local computer. To use this approach, you will need to login to the second HPC cluster first, and then from the cluster login, login to Trixie.
 
 To copy a file from the second HPC cluster to Trixie, use the following **scp** command on the Trixie server.
 
@@ -132,9 +132,9 @@ To copy an entire directory instead of just a file, please use the **–r** opti
 
 Shared project work and files should be placed in the shared project location under the following folder hierarchy
 
-```/gpfs/projects/<project-group>/```
+```/gpfs/projects/<project-group>/<project>```
 
-Where **project-group** is the name of your project group – for example, **AI4D** or **COVID**.
+Where **project-group** is the name of your project group – for example, **AI4D** or **COVID** - and **project** is the name of your project – for example, **core-01** or **bio-01**.
 
 To copy files to a project folder you should create a folder under the project directory and then copy files from your home directory to the new folder. In the example below user **John Doe** will copy two dataset files to the **AI4D/bio-01** project folder.
 
