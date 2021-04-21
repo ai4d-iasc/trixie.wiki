@@ -6,6 +6,8 @@ This page provides instructions for requesting a connection to an external syste
 
 # Request a Connection to an External System
 
+In order to submit a request to open a network flow between Trixie and an external HPC system, please perform the following procedure.
+
 Need instructions here - possible bullet list
 
 1. First item
