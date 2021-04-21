@@ -82,7 +82,7 @@ The procedures in this section assume that the advanced SSH configurations discu
 
 ##  Copy Files Directly
 
-This procedure requires that there is an approved network flow open between Trixie and the second HPC cluster. Please see the external HPC systems page for [[a list of approved external HPC systems | External HPC Systems#approved_external_systems]]. If there is an approved network flow, then files can be directly copied between Trixie and the second HPC cluster. This is the ideal situation and should be the fastest option in terms of overall network speed between the two systems.
+This procedure requires that there is an approved network flow open between Trixie and the second HPC cluster. Please see the external HPC systems page for [[a list of approved external HPC systems | External HPC Systems#approved-external-systems]]. If there is an approved network flow, then files can be directly copied between Trixie and the second HPC cluster. This is the ideal situation and should be the fastest option in terms of overall network speed between the two systems.
 
 To copy a file from the second HPC cluster to Trixie, use the following **scp** command on the Trixie server.
 
