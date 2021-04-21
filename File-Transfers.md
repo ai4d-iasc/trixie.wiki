@@ -2,7 +2,7 @@
 
 This document will describe various procedures for transferring files to and from Trixie.
 
-**Important Note:** Before proceeding with this configuration, please ensure that you have performed the [[external access setup | External Access Setup]] and [[advanced configuration | External Access Advanced Configuration]] procedures.
+**Important Note:** For external users, before proceeding with this configuration, please ensure that you have performed the [[external access setup | External Access Setup]] and [[advanced configuration | External Access Advanced Configuration]] procedures.
 
 # Transfers Between Your Local Computer and Trixie
 
