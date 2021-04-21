@@ -12,10 +12,10 @@ In order to submit a request to open a network flow between Trixie and an extern
 
 | Institution | System URL |
 | ----------- | ---------- |
-| Compute Canada - Cedar | N/A |
-| Compute Canada - Beluga | N/A |
-| Compute Canada - Niagra | N/A |
-| Compute Canada - Graham | N/A |
+| Compute Canada - Cedar | cedar.computecanada.ca|
+| Compute Canada - Beluga | beluga.computecanada.ca |
+| Compute Canada - Niagra | niagra.computecanada.ca |
+| Compute Canada - Graham | graham.computecanada.ca |
 | Vector Institute | v.vectorinstitute.ca |
 | NERSC.gov - Cori | cori.nersc.gov |
 
