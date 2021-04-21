@@ -10,7 +10,11 @@ The following sections detail how to transfer files between your local computer 
 
 ## Mac OSX / Linux
 
-To copy a file to the Trixie server, please use the **scp** command. Please note that for external collaborators, the use of this method requires that your system be configured as detailed in the [[advanced configuration document | External Access Advanced Configuration]] in order to provide a direct link between your local machine and the Trixie server.
+To copy a file to the Trixie server, please use the **scp** command.
+
+### External Users
+
+Please note that the use of this method requires that your system be configured as detailed in the [[advanced configuration document | External Access Advanced Configuration]] in order to provide a direct link between your local machine and the Trixie server.
 
 The following command will copy the file ```test.txt``` from John Doe’s local machine to his **admin.john.doe** account on Trixie. Please note that using **trixie** as the hostname will only work if you have configured SSH to use **ProxyJump** as detailed in the [[advanced configuration document | External Access Advanced Configuration]].
 
@@ -24,20 +28,36 @@ To copy an entire directory instead of just a file, please use the **–r** opti
 
 ```scp –r myWorkFilesDir trixie:/home/admin.john.doe```
 
+### Internal Users
+
+The following command will copy the file ```test.txt``` from John Doe’s local machine to his account on Trixie. Please note that the example assumes the username on Trixie is different than the username on the local machine.
+
+```scp test.txt doej@trixie.res.nrc.gc.ca:/home/doej```
+
+To copy a file from Trixie to your local machine, you basically reverse the arguments to the **scp** command.
+
+```scp doej@trixie.res.nrc.gc.ca:/home/doej/test.txt test.txt```
+
+To copy an entire directory instead of just a file, please use the **–r** option (for recursive) to the **scp** command.
+
+```scp –r myWorkFilesDir doej@trixie.res.nrc.gc.ca:/home/doej```
+
 ## Windows
 
 To copy a file to the Trixie server, please use the **pscp** command. 
 
-For non-NRC users, please note that the use of this method requires that you have two Putty profiles defined.
+### External Users
+
+Please note that the use of this method requires that you have two Putty profiles defined.
 
 1. A profile for the bastion server
 1. A profile for the Trixie server
 
-### Bastion Server Profile
+#### Bastion Server Profile
 
 The bastion server profile was likely created during the setup configuration for your external access to Trixie. If not, then please see the [[initialize SSH connection section | External Access Setup#initialize-ssh-connection-with-windows]] for detailed instructions on creating a profile for the bastion server.
 
-### Trixie Server Profile
+#### Trixie Server Profile
 
 Follow the procedure below to create the Trixie server profile.
 
@@ -69,6 +89,37 @@ Once you have the profiles created and saved, please follow the procedure below 
    1. To copy an entire directory instead of just a file, please use the **–r** option (for recursive) to the **pscp** command
         
       ```pscp –r myWorkFilesDir Trixie-pscp:/home/admin.john.doe```
+
+### Internal Users
+
+Please note that the use of this method requires that you have a Putty profile defined to access the Trixie server. Follow the procedure below to create the Trixie server profile.
+
+Under **Session**
+
+1. Set **Host Name (or IP address)**: *<username><span>@</span>trixie.res.nrc.gc.ca*
+1. Set **Port**: *22*
+1. Add a name for **Saved Sessions** – perhaps *Trixie-pscp*
+    
+   [[/images/trixie-pscp-putty-2.png]]
+    
+4. Click **Save**
+
+Once you have the profile created and saved, please follow the procedure below to run the **pscp** command.
+
+1. Open a **Command Prompt** window
+1. Use the **pscp** command in the **Command Prompt** window to copy files to or from the trixie server using the *Trixie-pscp* putty profile
+        
+   1. Copy the file ```test.txt``` from John Doe’s local machine to his **doej** account on trixie
+        
+      ```pscp test.txt Trixie-pscp:/home/doej```
+        
+   1. To copy a file from trixie to your local machine, you basically reverse the arguments to the **pscp** command
+
+      ```pscp Trixie-pscp:/home/doej/test.txt test.txt ```
+        
+   1. To copy an entire directory instead of just a file, please use the **–r** option (for recursive) to the **pscp** command
+        
+      ```pscp –r myWorkFilesDir Trixie-pscp:/home/doej```
 
 # Transfers Between Trixie and Another HPC Cluster
 
