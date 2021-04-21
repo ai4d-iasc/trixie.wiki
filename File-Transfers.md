@@ -98,7 +98,7 @@ To copy an entire directory instead of just a file, please use the **–r** opti
 
 ##  Login to Trixie From Second Cluster
 
-This procedure requires that there is an open network flow from the second HPC cluster to Trixie. If this is the case, then files can be copied between Trixie and the second HPC cluster via the Bastion Host, but without flowing through your local computer. To use this approach, you will need to login to the second HPC cluster first, and then from the cluster login, login to Trixie.
+This procedure requires that there is an open network flow from the second HPC cluster to Trixie. If this is the case, then files can be copied between Trixie and the second HPC cluster via the Bastion Host, but without flowing through your local computer. To use this approach, you will need to login to the second HPC cluster first, and then from the second HPC cluster computer, login to Trixie through the Bastion host.
 
 To copy a file from the second HPC cluster to Trixie, use the following **scp** command on the Trixie server.
 
