@@ -165,7 +165,7 @@ To copy an entire directory instead of just a file, please use the **–r** opti
 
 ##  Copy Files Through Your Local Computer
 
-This procedure requires that you copy file between the two clusters using your local computer as a bridge. The commands below should be executed on your local computer and not either of the cluster servers.
+This procedure requires that you copy files between the two clusters using your local computer as a bridge. The commands below should be executed on your local computer and not either of the cluster servers.
 
 To copy a file from the second HPC cluster to Trixie, use the following **scp** command on your local computer.
 
