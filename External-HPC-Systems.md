@@ -1,6 +1,6 @@
 # Overview
 
-There are many instances where researchers require connectivity to external HPC systems from Trixie. However, network access to and from Trixie is restricted to maintain a high level of security. Therefore, connections to external systems need to be approved before the connection can be opened.
+There many be instances where researchers require connectivity to external HPC systems from Trixie. However, network access to and from Trixie is restricted to maintain a high level of security. Therefore, connections to external systems need to be approved before the connection can be opened.
 
 This page provides instructions for requesting a connection to an external system, as well as a list of approved systems that already have an open connection.
 
