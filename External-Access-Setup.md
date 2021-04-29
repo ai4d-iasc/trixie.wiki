@@ -8,7 +8,7 @@ Once granted access, you will have two sets of credentials issued to access the 
 
 | Account | Purpose | User name format (example: John Doe) |
 | ------- | ------- | ------------------------------------ |
-| **PUB** |	Provides access to the external bastion host and used for the *LoginTC* second factor authentication | A combination of your first and last name. E.g.: john.doe@pub |
+| **PUB** |	Provides access to the external bastion host and used for the *LoginTC* second factor authentication | A combination of your first and last name. E.g.: john.doe@pub.nrc-cnrc.gc.ca |
 | **Trixie System**	| Provides access to Trixie | admin.firstname.lastname E.g.: admin.john.doe |
 
 Your NRC contact, or an NRC system administrator, will provide you with the PUB and Admin user names and passwords that you require to access the NRC systems. Note that on first login, you will be required to change your password. Please note: during the password change, the first prompt asks for a confirmation of your existing password prior to requesting a new one.
@@ -30,14 +30,14 @@ https://www.putty.org/
 
 For Mac OSX and Linux you can open a new terminal and connect to ```trixie.nrc-cnrc.gc.ca``` via ssh using your **PUB** account and the following command
 
-```ssh -l <firstname.lastname>@pub trixie.nrc-cnrc.gc.ca```
+```ssh -l <firstname.lastname>@pub.nrc-cnrc.gc.ca trixie.nrc-cnrc.gc.ca```
 
 ## Initialize SSH Connection with Windows
 
 For Windows, you can create a Putty profile to SSH into the bastion server
 
 Under **Session**
-1. Set **Host Name (or IP address)**: *<firstname.lastname><span>@</span>pub<span>@</span>trixie.nrc-cnrc.gc.ca*
+1. Set **Host Name (or IP address)**: *<firstname.lastname><span>@</span>pub.nrc-cnrc.gc.ca<span>@</span>trixie.nrc-cnrc.gc.ca*
 1. Set **Port**: *22*
 1. Add a name for **Saved Sessions** – perhaps *Bastion*
 
