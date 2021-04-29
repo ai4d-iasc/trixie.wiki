@@ -11,7 +11,7 @@ To configure SSH to automatically connect to the Trixie server, please open your
 ```
 Host trixie-bastion
   HostName trixie.nrc-cnrc.gc.ca
-  User <firstname>.<lastname>@pub 
+  User <firstname>.<lastname>@pub.nrc-cnrc.gc.ca 
   ControlMaster auto
   ControlPath ~/.ssh/sockets/%r@%h-%p
 
@@ -47,7 +47,7 @@ To configure SSH to automatically connect to the Trixie server, please set the f
       [[images/trixie-putty-2.png]]
 
 1. Under **Session**
-   1. Set **Host Name (or IP address)**: *<firstname.lastname><span>@</span>pub<span>@</span>trixie.nrc-cnrc.gc.ca*
+   1. Set **Host Name (or IP address)**: *<firstname.lastname><span>@</span>pub.nrc-cnrc.gc.ca<span>@</span>trixie.nrc-cnrc.gc.ca*
    1. Set **Port**: *22*
    1. Add a name for **Saved Sessions** – perhaps *Trixie*
 
