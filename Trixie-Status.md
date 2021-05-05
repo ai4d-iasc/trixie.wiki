@@ -1,7 +1,9 @@
 # Current Trixie Operational Status
 
 ## Upcoming Planned Downtime
-  
+
+- A period of downtime for the Trixie (AI4D) cluster is being scheduled for **Monday, May 17th from 8:00 am - 6:00 pm**. 
+Due to a hardware issue on the storage array there will need to be a scheduled maintenance period as per the vendors recommendation. Please note that the nature of the maintenance will require all jobs in the queue to be terminated at the start of the maintenance window.  
 
 ## Current Issues / Outages
 
