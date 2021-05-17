@@ -2,12 +2,11 @@
 
 ## Upcoming Planned Downtime
 
+None at this time
 
 ## Current Issues / Outages
 
-Trixie is currently shutdown for scheduled maintenance **Monday, May 17th from 8:00 am - 6:00 pm EDT**.
-
-Due to a hardware issue on the storage array scheduled maintenance is required per the vendors recommendation. 
+None at this time
 
 ## Past Events / Incidents
 - [RESOLVED - nodes back in main queue] - Compute nodes cn110 and cn125 have been taken out of the main queue to troubleshoot GPU issues
