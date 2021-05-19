@@ -10,7 +10,7 @@ The following sections detail how to transfer files between your local computer 
 
 ## Mac OSX / Linux
 
-To copy a file to the Trixie server, please use the **scp** command.
+To copy a file to the Trixie server, please use the **scp** command on your local machine.
 
 ### External Users
 
@@ -44,7 +44,7 @@ To copy an entire directory instead of just a file, please use the **–r** opti
 
 ## Windows
 
-To copy a file to the Trixie server, please use the **pscp** command. 
+To copy a file to the Trixie server, please use the **pscp** command on your local machine. 
 
 ### External Users
 
