@@ -63,7 +63,7 @@ Follow the procedure below to create the Trixie server profile.
 
 Under **Session**
 
-1. Set **Host Name (or IP address)**: *<admin.firstname.lastname><span>@</span>trixie.res.nrc.gc.ca*
+1. Set **Host Name (or IP address)**: *\<admin.firstname.lastname><span>@</span>trixie.res.nrc.gc.ca*
 1. Set **Port**: *22*
 1. Add a name for **Saved Sessions** – perhaps *Trixie-pscp*
     
@@ -96,7 +96,7 @@ Please note that the use of this method requires that you have a Putty profile d
 
 Under **Session**
 
-1. Set **Host Name (or IP address)**: *<username><span>@</span>trixie.res.nrc.gc.ca*
+1. Set **Host Name (or IP address)**: *\<username><span>@</span>trixie.res.nrc.gc.ca*
 1. Set **Port**: *22*
 1. Add a name for **Saved Sessions** – perhaps *Trixie-pscp*
     
