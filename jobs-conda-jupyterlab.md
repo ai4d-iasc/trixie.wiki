@@ -103,7 +103,10 @@ http://cn122:8888/?token=388199bb6ef0cad54ef195f1286301548fc15ec2a39eee3c
 or http://127.0.0.1:8888/?token=388199bb6ef0cad54ef195f1286301548fc15ec2a39eee3c
 
 #At that moment a GPU enabled Jupyter notebook is running on compute node "cn122" on port 8888
-#Using an ssh tunnel 8888:cn122:8888 would allow you to access the remote jupyter notebook by connecting to http://127.0.0.1:8888/?token=388199bb6ef0cad54ef195f1286301548fc15ec2a39eee3c
+#Using an ssh tunnel 8888:cn122:8888 (using the following ssh command from the hn2 command line prompt)
+ssh -Y -R 8888:cn122:8888 hn2
+#would allow you to access the remote jupyter notebook by connecting to
+#http://127.0.0.1:8888/?token=388199bb6ef0cad54ef195f1286301548fc15ec2a39eee3c
 ```
 
 :warning::warning::warning:
