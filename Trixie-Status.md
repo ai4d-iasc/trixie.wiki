@@ -9,10 +9,11 @@
 It has become necessary to add a firmware update to this maintenance window for the Mellanox switches.  This will cause the GPFS file system to become unavailable forcing us to shutdown the cluster entirely.  All jobs in the queue at the start of the maintenance period will likely be lost.
 
 Sorry for any inconvenience and let us know if you have any questions or concerns. 
-We are planning a period of scheduled downtime for the Trixie-AI4D cluster on **Monday June 28th from 8:00am to 4:00pm EDT**.  We do not expect to actually need the full 8 hours though and will send out a message when the cluster is back online. 
 
 ***
- 
+
+We are planning a period of scheduled downtime for the Trixie-AI4D cluster on **Monday June 28th from 8:00am to 4:00pm EDT**.  We do not expect to actually need the full 8 hours though and will send out a message when the cluster is back online. 
+
 This will allow a few maintenance tasks to be performed that would interrupt service. These tasks include modifying the partition structure on the primary head node as well as some security patching.  
 
 Please let us know if you have any questions or concerns about this downtime.  We will do our best to maintain the job queue during the maintenance.  
