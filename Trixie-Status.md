@@ -2,9 +2,12 @@
 
 ## Upcoming Planned Downtime
 
-### Update
-
 ***
+### Update 2 - June 28, 2021
+
+Due to unforeseen complications the maintenance period must be extended. An update will be sent out when the cluster becomes available.  
+
+### Update 1 - June 23, 2021
 
 It has become necessary to add a firmware update to this maintenance window for the Mellanox switches.  This will cause the GPFS file system to become unavailable forcing us to shutdown the cluster entirely.  All jobs in the queue at the start of the maintenance period will likely be lost.
 
