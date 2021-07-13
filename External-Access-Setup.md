@@ -63,7 +63,7 @@ Please perform the following steps to access Trixie.
 
    [[images/login2.png]]
 
-1. After you complete the two-factor authentication process in *LoginTC* you will be prompted to enter your **PUB** account password and then you will be forced to change your password. You should see a message similar to the one below – remember to enter your original password first.
+1. After you complete the two-factor authentication process in *LoginTC* you will be prompted to enter your **PUB** account password and then you will be forced to change your password. You should see a message similar to the one below – remember to enter your original password first and then enter your new password twice.
 
    [[images/login3.png]]
 
