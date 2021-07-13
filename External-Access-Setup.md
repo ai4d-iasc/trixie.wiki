@@ -72,6 +72,7 @@ Please perform the following steps to access Trixie.
 
    [[images/login4.png]]
 
+1. If you have your credentials for the ```trixie.res.nrc.gc.ca``` server you can skip this step. Otherwise, you will now need to contact the administrator who provided you with your credentials for the bastion server to obtain your credentials for the Trixie server
 1. You will need to login to Trixie next. From the bash prompt, use SSH to log into ```trixie.res.nrc.gc.ca``` with your Trixie **admin.<firstname.lastname>** account and password with a similar command as the following.
 
    ```ssh -l admin.<firstname.lastname>@trixie.res.nrc.gc.ca```
