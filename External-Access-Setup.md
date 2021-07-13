@@ -81,7 +81,7 @@ Please perform the following steps to access Trixie.
 
    [[images/login2.png]]
 
-1. You will be prompted to enter your Trixie **admin** account password and then you will be forced to change your password. You should see a message similar to the one below – remember to enter your original password first.
+1. You will be prompted to enter your Trixie **admin** account password and then you will be forced to change your password. You should see a message similar to the one below – remember to enter your original password first and then enter your new password twice.
 
    [[images/login3.png]]
 
@@ -108,7 +108,7 @@ If you get locked out of your account due to an expired password for any account
 
 1. Ensure you are logged into the Trixie server (trixie.res.nrc.gc.ca)
 1. Type **passwd** then hit **Enter**
-1. You will be prompted for your original (or current) password first and then you will be prompted to enter your new password twice. You should see a message similar to the one below – remember to enter your original password first.
+1. You will be prompted for your original (or current) password first and then you will be prompted to enter your new password twice. You should see a message similar to the one below – remember to enter your original password first and then enter your new password twice.
 
    [[images/login6.png]]
 
