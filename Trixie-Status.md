@@ -2,7 +2,13 @@
 
 ## Upcoming Planned Downtime
 
-None at this time
+### Monday August 23, 2021
+
+There will be a maintenance period for the Trixe AI4D Cluster on Monday August 23rd starting at 8:00 am EDT.  Access to the cluster will not be possible during the maintenance.  
+ 
+The entire day will be reserved for the maintenance but current estimates suggest it will be returned to service by noon.  Maintenance will involve the replacement of a power distribution unit in one of the racks as well as configuration changes on the primary head node.   
+ 
+Every effort will be made to preserve the job queue during the maintenance.
 
 ## Current Issues / Outages
 
