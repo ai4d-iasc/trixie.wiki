@@ -12,7 +12,7 @@ Trixie is designated for collaborative research in support of the NRC AI4D Chall
 
 Trixie access requests can be completed by the NRC PI in consultation with their external collaborators.  Access will only be granted for approved NRC (internal or collaborative) projects.
 
-The access request form will be made available via this wiki in the near future.  In the meantime, the form can be requested from the AI4D program director, Kevin Thomson.
+The access request form will be made available via this wiki in the near future.  In the meantime, the form can be requested from the AI4D program director, Phil Kaye.
 
 # NRC authorized users only - Utilisateurs autorisés du CNRC seulement
 
@@ -39,7 +39,7 @@ Tous les utilisateurs doivent respecter la Politique sur l’utilisation accepta
 
 # Getting an account
 
-Accounts will be generated as required based on approved Trixie access request forms.  If you have an approved access request, but have not received account information, you can contact the AI4D Program Director, Kevin Thomson for assistance.
+Accounts will be generated as required based on approved Trixie access request forms.  If you have an approved access request, but have not received account information, you can contact the AI4D Program Director, Phil Kaye for assistance.
 
 # Username and Password
 Your username and password are the same as your ORANGE RES account. 
