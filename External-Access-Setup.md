@@ -58,7 +58,7 @@ Please perform the following steps to access Trixie.
 
    [[images/trixie-putty-loginTC.png]]
 
-1. Press **1** and then check your *LoginTC* device as setup above to approve the login request
+1. Press **1** followed by the **Enter** key and then check your *LoginTC* device as setup above to approve the login request
 1. If a message similar to the one below appears, then simply type in **yes** to the prompt as shown below
 
    [[images/login2.png]]
