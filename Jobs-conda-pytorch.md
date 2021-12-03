@@ -11,7 +11,7 @@ module load miniconda3-4.8.2-gcc-9.2.0-sbqd2xu
 conda create --name pytorch python=3.7
 source activate pytorch
 # install pytorch dependencies via conda
-conda install pytorch torchvision cudatoolkit=10.1 -c pytorch
+conda install pytorch==1.7.1 torchvision==0.8.2 cudatoolkit=10.1 -c pytorch
 ```
 
 ### 2. Create a test pytorch python script: testtorch.py
