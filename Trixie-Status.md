@@ -6,7 +6,7 @@ None at this time
 
 ## Current Issues / Outages
 
-None at this time
+December 15, 2021 - Trixie is currently unavailable and the issue is being investigated.
 
 ## Past Events / Incidents
 - [RESOLVED] - Thursday Dec 2, 2021 - SSH connection to Trixie via the external bastion host are being blocked. Internal NRC network connectivity and Trixie operations continue normally. Investigation of root cause underway.
