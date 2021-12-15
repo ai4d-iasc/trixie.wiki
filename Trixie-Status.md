@@ -6,7 +6,7 @@ None at this time
 
 ## Current Issues / Outages
 
-**Wednesday December 15, 2021****** - External access to Trixie is not available. It appears that there is an error with the SSL cert for the external LoginTC URL. When trying to use the LoginTC app on your phone to accept a login request a certificate error appears and the request is never received. Hopefully the issue will be resolved quickly, but access could be offline for a day or two. 
+**Wednesday December 15, 2021** - External access to Trixie is not available. It appears that there is an error with the SSL cert for the external LoginTC URL. When trying to use the LoginTC app on your phone to accept a login request a certificate error appears and the request is never received. Hopefully the issue will be resolved quickly, but access could be offline for a day or two. 
 
 ## Past Events / Incidents
 - [RESOLVED] - Wednesday December 15, 2021 - Trixie is currently unavailable and the issue is being investigated.
