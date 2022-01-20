@@ -181,13 +181,20 @@ To copy an entire directory instead of just a file, please use the **–r** opti
 
 # Copy Files to a Project Folder
 
-Shared project work and files should be placed in the shared project location under the following folder hierarchy
+Project folders have been created for users to use for a couple of purposes:
+
+1. Storage of data files to use with Trixie. Although you can use your home directory for limited storage of files, it is strongly recommended that you use the project folder instead as there are higher disk quotas for project folders.
+1. Sharing of project work and files with team members
+
+Please note that users should be diligent and remove any files and folders (in both the project folder and your home folder) once they are no longer required. This helps to optimize disk usage and avoid disk space issues for all users, not just your own usage.
+
+The project folder can be found under the following folder hierarchy
 
 ```/gpfs/projects/<project-group>/<project>```
 
 Where **project-group** is the name of your project group – for example, **AI4D** or **COVID** - and **project** is the name of your project – for example, **core-01** or **bio-01**.
 
-To copy files to a project folder you should create a folder under the project directory and then copy files from your home directory to the new folder. In the example below user **John Doe** will copy two dataset files to the **AI4D/bio-01** project folder.
+To copy files to a project folder you should create a personal folder under the project directory and then copy files from your home directory to the new folder. In the example below user **John Doe** will copy two dataset files to the **AI4D/bio-01** project folder.
 
 1. Change directory to the project folder
 
