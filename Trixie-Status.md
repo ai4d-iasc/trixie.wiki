@@ -6,6 +6,8 @@ None at this time
 
 ## Current Issues / Outages
 
+**Tuesday January 25, 2022 Update** - There is a technical issue with the SSC managed switch due to a recent power outage. Access from Legacy and RES should still function but external access through the Bastion Host is not working. An SSC technician is supposed to be on site tomorrow morning to investigate.
+
 **Tuesday January 25, 2022** - There appears to be several issues with the Trixie HPC that are impacting access through the Bastion Host and general performance on the headnode.  KITS-ITOps is investigating and hopes to resolve the issues as soon as possible.  We will provide an update when we have more information.
 
 ## Past Events / Incidents
