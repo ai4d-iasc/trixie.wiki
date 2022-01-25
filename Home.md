@@ -1,6 +1,6 @@
 # Welcome to the Trixie HPC wiki
 
-# [[Trixie Status]]
+# [[Trixie Status]] - Access issues are being experienced
 
 # Trixie - not just an GPU Cluster
 
