@@ -44,9 +44,11 @@ To copy an entire directory instead of just a file, please use the **–r** opti
 
 ## Windows Using *WinSCP*
 
-To copy a file to the Trixie server, please use the **WinSCP** command on your local machine. If you need to install **WinSCP** then please download and install it from [this site](https://winscp.net/eng/download.php)
+To copy a file to the Trixie server, please use the **WinSCP** command on your local machine.
 
 ### External Users
+
+If you need to install **WinSCP** then please download and install it from [this site](https://winscp.net/eng/download.php)
 
 First you will need to configure **WinSCP** to connect to Trixie using an SSH tunnel. Open **WinSCP** and follow the procedure below to configure Trixie to access it via an SSH tunnel.
 
@@ -89,6 +91,8 @@ First you will need to configure **WinSCP** to connect to Trixie using an SSH tu
 1. Once you are logged into your session, you can drag and drop the files you need to transfer between the two file listings
 
 ### Internal Users
+
+If you need to install **WinSCP** then please install it from the **NRC Software Portal** on your desktop.
 
 First you will need to configure **WinSCP** to connect to Trixie. Open **WinSCP** and follow the procedure below to configure Trixie.
 
