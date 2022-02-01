@@ -42,11 +42,86 @@ To copy an entire directory instead of just a file, please use the **–r** opti
 
 ```scp –r myWorkFilesDir doej@trixie.res.nrc.gc.ca:/home/doej```
 
-## Windows
+## Windows Using *WinSCP*
+
+To copy a file to the Trixie server, please use the **WinSCP** command on your local machine. If you need to install **WinSCP** then please download and install it from [this site](https://winscp.net/eng/download.php)
+
+### External Users
+
+First you will need to configure **WinSCP** to connect to Trixie using an SSH tunnel. Open **WinSCP** and follow the procedure below to configure Trixie to access it via an SSH tunnel.
+
+1. Click the **New Session** button
+
+   [[/images/trixie-winscp-1.png]]
+
+1. In the window that pops up, perform the following
+   1. Make sure the **File protocol** is set to *SCP*
+   1. Set the **Host name**: *trixie.res.nrc.gc.ca*
+   1. Set the **User name**: *\<admin.firstname.lastname>*<br>
+      The window should now look similar to the following
+
+      [[/images/trixie-winscp-2.png]]
+
+   1. Click the **Advanced** button
+
+1. In the window that pops up, perform the following
+   1. Click the **Tunnel** item in the left pane
+   1. Select the **Connect through SSH tunnel** option
+   1. Set **Host name**: *trixie.nrc-cnrc.gc.ca*
+   1. Set **User name**: *\<username><span>@</span>pub.nrc-cnrc.gc.ca*<br>
+      The window should now look similar to the following
+
+      [[/images/trixie-winscp-3.png]]
+
+   1. Click the **OK** button
+
+1. Click the **Save** button in the previous popup window
+1. In the window that pops up, perform the following
+   1. Type in a **Site name** - perhaps *Trixie*<br>
+      The window should now look similar to the following
+
+      [[/images/trixie-winscp-4.png]]
+
+   1. Click the **OK** button
+
+1. Click the **Login** button in the previous popup window<br>
+   You will be prompted to authenticate with **LoginTC** (you will need to type **1**) and both your **Pub** and **Trixie** passwords
+1. Once you are logged into your session, you can drag and drop the files you need to transfer between the two file listings
+
+### Internal Users
+
+First you will need to configure **WinSCP** to connect to Trixie. Open **WinSCP** and follow the procedure below to configure Trixie.
+
+1. Click the **New Session** button
+
+   [[/images/trixie-winscp-1.png]]
+
+1. In the window that pops up, perform the following
+   1. Make sure the **File protocol** is set to *SCP*
+   1. Set the **Host name**: *trixie.res.nrc.gc.ca*
+   1. Set the **User name**: *\<username>*<br>
+      The window should now look similar to the following
+
+      [[/images/trixie-winscp-5.png]]
+
+   1. Click the **Save** button
+1. In the window that pops up, perform the following
+   1. Type in a **Site name** - perhaps *Trixie*<br>
+      The window should now look similar to the following
+
+      [[/images/trixie-winscp-4.png]]
+
+   1. Click the **OK** button
+
+1. Click the **Login** button in the previous popup window<br>
+   You will be prompted to authenticate with your **Trixie** password
+1. Once you are logged into your session, you can drag and drop the files you need to transfer between the two file listings
+
+## Windows Using the *pscp* Command From Putty
 
 To copy a file to the Trixie server, please use the **pscp** command on your local machine. 
 
-### External Users
+### External Users - this process does not work at the moment
 
 Please note that the use of this method requires that you have two Putty profiles defined.
 
