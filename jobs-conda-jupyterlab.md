@@ -93,8 +93,7 @@ Submitted batch job 4502
 #you will get a jobid look for your log file names based on the job-name and the jobid
 tail -f My_Awesome_Jupyter.gpu-4502.out
 
-#look for the Jupyter notebook output you will get the node it is running on and the port number it is
-listening on. for example:
+#look for the Jupyter notebook output you will get the node it is running on and the port number it is listening on. for example:
 #[...]
 To access the notebook, open this file in a browser:
 file:///gpfs/home/paulp/.local/share/jupyter/runtime/nbserver-24429-open.html
