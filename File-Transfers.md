@@ -50,7 +50,7 @@ To copy a file to the Trixie server, please use the **WinSCP** command on your l
 
 If you need to install **WinSCP** then please download and install it from [this site](https://winscp.net/eng/download.php)
 
-First you will need to configure **WinSCP** to connect to Trixie using an SSH tunnel. Open **WinSCP** and follow the procedure below to configure Trixie to access it via an SSH tunnel.
+First you will need to configure **WinSCP** to connect to Trixie using an SSH tunnel. Open **WinSCP** and follow the procedure below to configure it to access Trixie via an SSH tunnel.
 
 1. Click the **New Session** button
 
