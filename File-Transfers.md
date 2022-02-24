@@ -94,7 +94,7 @@ First you will need to configure **WinSCP** to connect to Trixie using an SSH tu
 
 If you need to install **WinSCP** then please install it from the **NRC Software Portal** on your desktop.
 
-First you will need to configure **WinSCP** to connect to Trixie. Open **WinSCP** and follow the procedure below to configure Trixie.
+First you will need to configure **WinSCP** to connect to Trixie. Open **WinSCP** and follow the procedure below to configure it to access Trixie.
 
 1. Click the **New Session** button
 
