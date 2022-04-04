@@ -2,7 +2,9 @@
 
 ## Upcoming Planned Downtime
 
-None at this time
+**Monday April 11 - Wednesday April 13, 2022 (3 days)** Please note that Trixie (AI4D HPC cluster) will be unavailable from April 11-13th (3 days) due to a scheduled upgrade. The GPFS file system will be upgraded during this time.
+
+If you have any questions or concerns about this maintenance please send an email to ITOperations-OperationsTI@nrc-cnrc.gc.ca. 
 
 ## Current Issues / Outages
 
