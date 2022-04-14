@@ -1,6 +1,6 @@
 # Welcome to the Trixie HPC wiki
 
-# [[Trixie Status]] Planned outage April 11 - 13 (3 days)
+# [[Trixie Status]] Planned outage April 11 - ? Now extended
 
 # Trixie - not just an GPU Cluster
 
