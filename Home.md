@@ -1,6 +1,6 @@
 # Welcome to the Trixie HPC wiki
 
-# [[Trixie Status]] Planned outage April 11 - ? Now extended
+# [[Trixie Status]] Back online but with storage array issues
 
 # Trixie - not just an GPU Cluster
 
