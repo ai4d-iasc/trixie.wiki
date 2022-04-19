@@ -2,6 +2,12 @@
 
 ## Upcoming Planned Downtime
 
+**UPDATE - Tuesday April 19, 2022** We are returning the AI4D-Trixie cluster to operational status. Unfortunately the storage array is in a degraded state and is only operating with 25% of its normal transfer capacity.  Expect to see slowness from i/o intensive operations.
+
+All of the Compute Nodes as well as the Head Node have been re-imaged.  The default operating environment has changed so expect many versions of the software loaded when you login to have changed. This may cause issues with job scripts created for the previous environment.
+
+If you experience any issues please let us know (ITOperations-OperationsTI@nrc-cnrc.gc.ca).
+
 **IMPORTANT UPDATE - Thursday April 14, 2022:** Due to complications with the upgrade of the storage array the scheduled downtime for the AI4D-Trixie cluster has been extended.  There is currently no estimate for when the cluster will return to service but an update will be sent out as soon as there is more information.
 
 Thank you and sorry for the inconvenience.  ​
