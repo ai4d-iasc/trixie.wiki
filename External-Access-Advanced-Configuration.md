@@ -37,7 +37,7 @@ To configure SSH to automatically connect to the Trixie server, please set the f
 
 1. Under **Connection -> SSH**
    1. Set **Remote command**: ```ssh –A –Y admin.<firstname>.<lastname>@trixie.res.nrc.gc.ca```
-   1. Select the option **Share SSH connections if possible** – this will enable you to establish multiple connections to Trixie – see the next section for more information
+   1. Select the option **Share SSH connections if possible** – this will enable you to establish multiple connections to Trixie
 
       [[images/trixie-putty-1.png]]
 
