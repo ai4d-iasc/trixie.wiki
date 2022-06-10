@@ -30,7 +30,7 @@ https://www.putty.org/
 
 For Mac OSX and Linux you can open a new terminal and connect to ```trixie.nrc-cnrc.gc.ca``` via ssh using your **PUB** account and the following command
 
-```ssh -l <firstname.lastname>@pub.nrc-cnrc.gc.ca trixie.nrc-cnrc.gc.ca```
+```ssh <firstname.lastname>@pub.nrc-cnrc.gc.ca trixie.nrc-cnrc.gc.ca```
 
 ## Initialize SSH Connection with Windows
 
@@ -75,7 +75,7 @@ Please perform the following steps to access Trixie.
 1. If you have your credentials for the ```trixie.res.nrc.gc.ca``` server you can skip this step. Otherwise, you will now need to contact the administrator who provided you with your credentials for the bastion server to obtain your credentials for the Trixie server
 1. You will need to login to Trixie next. From the bash prompt, use SSH to log into ```trixie.res.nrc.gc.ca``` with your Trixie **admin.<firstname.lastname>** account and password with a similar command as the following.
 
-   ```ssh -l admin.<firstname.lastname>@trixie.res.nrc.gc.ca```
+   ```ssh admin.<firstname.lastname>@trixie.res.nrc.gc.ca```
 
 1. If a message similar to the one below appears, then simply type in **yes** to the prompt as shown below
 
