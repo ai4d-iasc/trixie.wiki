@@ -104,6 +104,14 @@ Watch for the pop-up message notifying you to change your password, or set yours
 
 If you get locked out of your account due to an expired password for any account, notify your NRC contact who can have the password reset.
 
+## Change Your PUB Password
+
+You can change your PUB password by logging into the following website. The site allows you to manage your PUB account.
+
+[PUB Account Management](https://login-connexion.nrc-cnrc.gc.ca)
+
+Please note that the **Reset Password** feature will not work if you do not fill in the security questions on the website. Therefore it is **strongly recommended** that you fill in the security questions so that you can reset your password if necessary.
+
 ## Change Your Admin Password via Linux Terminal
 
 1. Ensure you are logged into the Trixie server (trixie.res.nrc.gc.ca)
