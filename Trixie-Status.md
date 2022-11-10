@@ -2,7 +2,15 @@
 
 ## Upcoming Planned Downtime
 
-None at this time
+**Monday November 28, 2022** - A period of downtime is required for the Trixie HPC cluster to perform some routine maintenance and upgrades. 
+
+This downtime is scheduled for the day of **Monday November 28th.**
+ 
+A notice will be sent out when the downtime is completed, and the cluster is back online. If you have any questions or concerns about this maintenance or the maintenance schedule please let us know.
+ 
+Thank you for your patience.
+
+IT Operations: ITOperations-OperationsTI@nrc-cnrc.gc.ca
 
 ## Current Issues / Outages
 
