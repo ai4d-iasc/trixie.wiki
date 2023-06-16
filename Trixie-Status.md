@@ -2,7 +2,7 @@
 
 ## Upcoming Planned Downtime
 
-None at this time
+**Monday June 19, 2023 - Wednesday June 21, 2023** - Please note that in support of the new generator installation taking place at building M-55, RPPM will be shutting down power to building M-55, taking place on two consecutive evenings. Trixie HPC will be unavailable during the scheduled period of Monday June 19th 1:00 pm EDT to morning of Wednesday June 21st. A notice will be sent out when the downtime is completed, and the cluster is back online. If you have any questions or concerns about this maintenance or the maintenance schedule please let us know. Thank you for your patience. IT Operations: ITOperations-OperationsTI@nrc-cnrc.gc.ca
 
 ## Current Issues / Outages
 
