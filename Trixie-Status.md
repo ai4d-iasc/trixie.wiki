@@ -2,8 +2,7 @@
 
 ## Upcoming Planned Downtime
 
-None at this time
-
+**Monday July 19, 2023 - Wednesday July 20, 2023** - Please note that RPPM will be shutting down regular power to building M-55 for electrical emergency repairs on July 20th from 6 to 7AM EDT. KITS will therefore be shutting down the Trixie HPC from July 19th at 5 PM to soon after 7AM on the 20th. A notice will be sent out when the downtime is completed and the cluster is back online. If you have any questions or concerns please let us know. IT Operations: ITOperations-OperationsTI@nrc-cnrc.gc.ca
 
 ## Current Issues / Outages
 
