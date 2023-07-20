@@ -1,6 +1,6 @@
 # Welcome to the Trixie HPC wiki
 
-# [[Trixie Status]] Downtime July 19 - 20, 2023
+# [[Trixie Status]]
 
 # Trixie - not just an GPU Cluster
 
