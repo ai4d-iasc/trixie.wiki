@@ -2,7 +2,7 @@
 
 ## Upcoming Planned Downtime
 
-None at this time
+**Tuesday, August 29th, 2023** - KITS will be performing a maintenance on the Trixie HPC cluster on Tuesday, August 29th at 6AM EDT. The cluster should be brought back online around 12PM. Jobs with a run time conflicting with the maintenance starting period will stay in the queue and run after the maintenance. A notice will be sent out when the downtime is completed and the cluster is back online.  If you have any questions or concerns please let us know. Research Platform Support: rps-spr@nrc-cnrc.gc.ca
 
 ## Current Issues / Outages
 
