@@ -1,6 +1,6 @@
 # Welcome to the Trixie HPC wiki
 
-# [[Trixie Status]] - Maintenance Monday August 28
+# [[Trixie Status]]
 
 # Trixie - not just an GPU Cluster
 
