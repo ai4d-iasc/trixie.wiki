@@ -39,7 +39,7 @@ Tous les utilisateurs doivent respecter la Politique sur l’utilisation accepta
 
 # Getting an account
 
-Accounts will be generated as required based on approved Trixie access request forms.  If you have an approved access request, but have not received account information, you can contact the AI4D Program Director, Phil Kaye for assistance.
+Accounts will be generated as required based on approved Trixie access request forms.  If you have an approved access request, but have not received account information, you can contact the AI4D Program Manager, Patricia Oakley for assistance.
 
 # Username and Password
 Your username and password are the same as your RES (orange) account. 
