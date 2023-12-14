@@ -2,7 +2,7 @@
 
 ## Upcoming Planned Downtime
 
-Please note that the power interruption scheduled for Thursday, December 14 has been cancelled, therefore there will be no service interruption.
+None at this time
 
 ## Current Issues / Outages
 
