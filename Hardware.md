@@ -26,14 +26,15 @@ https://slurm.schedmd.com
 # Filesystem
 * 1 PB of GPFS storage total, with the following mount points and quotas
 
-* /home/username
-User space. Not backed up. Soft quota 500 GB.
+* /home/username\
+  User space. Not backed up. Soft quota 1 TB.
 
-* /gpfs/projects/PROGRAM/project_id
-Shared space for sharing files between users within a project. Each project has a default quota of 1 TB. If additional space is needed projects can make an official request. Space is not backed up.
+* /gpfs/projects/PROGRAM/project_id\
+  Shared space for sharing files between users within a project. Each project has a default quota of 1 TB. If additional space is needed 
+  projects can make an official request. Space is not backed up.
 
-* /gpfs/scratch/
-User controlled scratch space for running jobs. Not backed up. Subject to [[Purge policy]]
+* /gpfs/scratch/\
+  User controlled scratch space for running jobs. Not backed up. Subject to [[Purge policy]]
 
 
 
