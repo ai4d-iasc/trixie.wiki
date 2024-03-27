@@ -2,7 +2,7 @@
 
 ## Upcoming Planned Downtime
 
-None at this time
+**Friday, April 12, 2024** - This downtime is scheduled to start at 2:30PM EDT on Friday April 12th and will conclude on the evening of Sunday the 14th. A notice will be sent out when the downtime is completed, and the cluster is back online. If you have any questions or concerns about this shutdown, please let us know. Thank you for your patience. Research Platform Support
 
 ## Current Issues / Outages
 
