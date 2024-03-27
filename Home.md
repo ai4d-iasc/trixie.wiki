@@ -1,6 +1,6 @@
 # Welcome to the Trixie HPC wiki
 
-# [[Trixie Status]] - online
+# [[Trixie Status]] - Scheduled downtime Apr 12
 
 # Trixie - not just an GPU Cluster
 
