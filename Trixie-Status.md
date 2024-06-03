@@ -2,10 +2,12 @@
 
 ## Upcoming Planned Downtime
 
-**None**
+**Thursday, June 6, 2024** - Trixie Bastion Host Shutdown Notice - **For users connecting from the Internet or the Legacy network**. This bastion host upgrades will require downtime that is scheduled to start at 7:00AM EDT on June 6th and will conclude at 5PM. Although the bastion hosts will be offline during this time, jobs summitted prior to this maintenance window by users connecting through the bastion host will continue to run normally. If you have any questions or concerns about this upgrade, please let us know. Thank you for your patience. Research Platform Support
 
 ## Current Issues / Outages
+
 ### Minor Outage/Issue related to CVMFS
+
 There is currently a firewall issue resolving some addresses/URLs from the Digital Research Alliance of Canada (formerly Compute Canada) CVMFS mirrors which is affecting the loading of some modules. The issue is being worked on presently.
 
 ## Past Events / Incidents
