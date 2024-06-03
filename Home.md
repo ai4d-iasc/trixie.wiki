@@ -1,6 +1,8 @@
 # Welcome to the Trixie HPC wiki
 
-# [[Trixie Status]] - Scheduled downtime May 3
+# [[Trixie Status]] - Minor outage Related to CVMFS
+
+There is currently a firewall issue resolving some addresses/URLs from the Digital Research Alliance of Canada (formerly Compute Canada) CVMFS mirrors which is affecting the loading of some modules. The issue is being worked on presently.
 
 # Trixie - not just an GPU Cluster
 
