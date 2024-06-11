@@ -2,13 +2,14 @@
 
 ## Upcoming Planned Downtime
 
-**Thursday, June 6, 2024** - Trixie Bastion Host Shutdown Notice - **For users connecting from the Internet or the Legacy network**. This bastion host upgrades will require downtime that is scheduled to start at 7:00AM EDT on June 6th and will conclude at 5PM. Although the bastion hosts will be offline during this time, jobs summitted prior to this maintenance window by users connecting through the bastion host will continue to run normally. If you have any questions or concerns about this upgrade, please let us know. Thank you for your patience. Research Platform Support
+### None
 
 ## Current Issues / Outages
 
 ### None
 
 ## Past Events / Incidents
+- [RESOLVED] - Thursday, June 6, 2024 - Trixie Bastion Host Shutdown Notice - For users connecting from the Internet or the Legacy network. This bastion host upgrades will require downtime that is scheduled to start at 7:00AM EDT on June 6th and will conclude at 5PM. Although the bastion hosts will be offline during this time, jobs summitted prior to this maintenance window by users connecting through the bastion host will continue to run normally. If you have any questions or concerns about this upgrade, please let us know. Thank you for your patience. Research Platform Support
 - [RESOLVED] - Tuesday, June 5, 2024 - There is currently a firewall issue resolving some addresses/URLs from the Digital Research Alliance of Canada (formerly Compute Canada) CVMFS mirrors which is affecting the loading of some modules. Please report any outstanding issues on either the issues page or the RPS mailbox.
 - [RESOLVED] - Friday, May 3, 2024 - This downtime is scheduled to start at 2:30PM EDT on Friday May 3rd and will conclude on the evening of Sunday the 5th. A notice will be sent out when the downtime is completed, and the cluster is back online. If you have any questions or concerns about this shutdown, please let us know. Thank you for your patience. Research Platform Support
 - [RESOLVED] - Friday, April 12, 2024 - This downtime is scheduled to start at 2:30PM EDT on Friday April 12th and will conclude on the evening of Sunday the 14th. A notice will be sent out when the downtime is completed, and the cluster is back online. If you have any questions or concerns about this shutdown, please let us know. Thank you for your patience. Research Platform Support
