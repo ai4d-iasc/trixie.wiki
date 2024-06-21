@@ -2,7 +2,9 @@
 
 ## Upcoming Planned Downtime
 
-### None
+**Friday June 28, 2024** - The Research Platform Support team is currently proceeding with operating system and storage appliance upgrades on the cluster. In order to do the storage appliance upgrade, the cluster will be offline from the 28th of June at 6AM EDT to the afternoon of July the 2nd for a final data synchronization from the old appliance to the new appliance. Please see the email sent out to users Friday, June 21 for important details concerning this change in the Trixie infrastructure. Thank you for your patience. Research Platform Support
+
+**Note:** If you did not receive the email mentioned above, please send Justin Hickey a note and he will forward it to you.
 
 ## Current Issues / Outages
 
