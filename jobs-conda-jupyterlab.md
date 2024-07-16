@@ -135,9 +135,79 @@ print(device_lib.list_local_devices())
 * you can as some information on the partitions using "sinfo" 
 * you can get some details on accounting using "sacct"
 * The Terminal within jupyter-lab runs within your job so it is safe to use to perform monitoring or other tasks that could be bothersome to others if ran on the head node. If you intend to use a lot of resource like this consider raising how many cores/cpus you request and maybe the RAM also...
-* a nice one liner to run a monitoring task for the GPU, this command will run indefinately each second and output the listed parameters.
+* a nice one liner to run a monitoring task for the GPU, this command will run indefinitely each second and output the listed parameters.
 ```bash
 nvidia-smi --query-gpu=timestamp,name,pci.bus_id,driver_version,pstate,pcie.link.gen.max,pcie.link.gen.current,temperature.gpu,utilization.gpu,utilization.memory,memory.total,memory.free,memory.used --format=csv -l 1
 ```
 
 :bulb::bulb::bulb:
+
+
+# Making a SSH Tunnel Straight to the Node
+
+This is somewhat of a rehash of the previous section but here's another way by creating a tunnel straight to the node.
+
+```
+#!/bin/bash
+# vim:nowrap:
+
+#SBATCH --job-name=Jupyter
+#SBATCH --comment="Jupyter"
+##SBATCH --comment="registry.maze.science.gc.ca/ssc-hpcs/generic-job:ubuntu22.04"
+
+# On Trixie
+#SBATCH --partition=JobTesting
+#SBATCH --account=dt-mtp
+
+#SBATCH --gres=gpu:1
+#SBATCH --time=6:00:00
+#SBATCH --nodes=1
+#SBATCH --ntasks-per-node=4
+#SBATCH --cpus-per-task=6
+#SBATCH --mem=96G
+#SBATCH --open-mode=append
+#SBATCH --requeue
+#SBATCH --signal=B:USR1@30
+#SBATCH --output=%x-%j.out
+
+# Fix SLURM environment variables.
+SLURM_JOB_CPUS_PER_NODE=${SLURM_JOB_CPUS_PER_NODE%%(*)}   # '24(x2)' => 24
+SLURM_TASKS_PER_NODE=${SLURM_TASKS_PER_NODE%%(*)}   # '4(x2)' => '4'
+
+# NOTE: We set OMP_NUM_THREADS or else we get the following Warning:
+# WARNING:torch.distributed.run:
+# *****************************************
+# Setting OMP_NUM_THREADS environment variable for each process to be 1 in
+# default, to avoid your system being overloaded, please further tune the
+# variable for optimal performance in your application as needed.
+# *****************************************
+export OMP_NUM_THREADS=${SLURM_CPUS_PER_TASK:-$(nproc)}
+
+source /gpfs/projects/DT/mtp/models/WMT2020/opt/miniconda3/bin/activate ""
+conda activate ScientificPythonStack
+jupyter notebook --no-browser --port 8889  --ip=*
+```
+
+Then start the notebook
+```
+sbatch jupyter.slurm
+```
+
+You will need to know on what node your job is running.
+Use `squeue` to get the worker node name.
+or you could also look at the log `tail -f Jupyter*.out` to grab the url.
+
+## SSH Tunnel
+
+To create a tunnel with `Putty` replacing `cnXXX` with your worker's hostname:
+* right click putty's title bar
+* change settings
+* connection > SSH> tunnels
+* source port 8888
+* destination cnXXX:8888
+* CLICK ADD
+* then apply
+
+## Finally Stop your Worker
+
+It is IMPORTANT to `scancel <JOBID>` when you are not using your jupyter notebook.
