@@ -1,10 +1,11 @@
 Trixie is a GPU cluster consisting of 36 nodes, each with NVIDIA V100 GPU, a fast, Infiniband Interconnect, and a large 1 PB global filesystem
 
 # Operating system
-Runs CentOS 7
+Runs RHEL 9
 
 # Job scheduler
 https://slurm.schedmd.com
+`slurm 22.05.9`
 (for example run scripts on Trixie see [[Running-jobs]])
 
 # Headnode (2 available)
