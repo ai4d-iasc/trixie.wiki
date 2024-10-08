@@ -17,11 +17,11 @@
 
   If you have any questions regarding this maintenance, do not hesitate to communicate with us (rps-spr@nrc-cnrc.gc.ca)
 
-- **Friday, October 18, 2024** - The Trixie cluster will be shutdown because of a planned electrical outage that will allow RPPM to 
+- **Thursday, October 17, 2024** - The Trixie cluster will be shutdown because of a planned electrical outage that will allow RPPM to 
   commission the new emergency power generator.
 
-  - Start date: Friday, October 18, 6:00 AM EDT
-  - End date: Sunday, October 20, 6:00 PM EDT
+  - Start date: Thursday, October 17, 6:00 AM EDT
+  - End date: Monday, October 21, 6:00 PM EDT
  
   If you have any further questions, do not hesitate to contact us at your earliest convenience (rps-spr@nrc-cnrc.gc.ca).
 
