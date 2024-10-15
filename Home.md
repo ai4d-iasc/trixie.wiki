@@ -1,6 +1,6 @@
 # Welcome to the Trixie HPC wiki
 
-# [[Trixie Status]] Outages Oct 15 and Oct 17-21
+# [[Trixie Status]] Outages Oct 17-21, and Oct 22
 
 # Trixie - not just an GPU Cluster
 
