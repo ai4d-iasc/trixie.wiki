@@ -2,21 +2,6 @@
 
 ## Upcoming Planned Downtime
 
-- **Tuesday, October 15th, 2024** - As a reminder, LoginTC is used as a second authentication service for:
- 
-  - Bastion host for external access to Trixie High Performance Computing Clusters
-  - NRC external collab
-  - NetOps
- 
-  A maintenance period is required to perform system upgrades. Therefore, the LoginTC service will be unavailable on<br>
-  **Tuesday, October 15th, from 3PM to 5PM EDT**
-
-  Consequently, you will not be able to access the service for which LoginTC provides authentication.
- 
-  Internal access to Trixie will still be available during this time.
-
-  If you have any questions regarding this maintenance, do not hesitate to communicate with us (rps-spr@nrc-cnrc.gc.ca)
-
 - **Thursday, October 17, 2024** - The Trixie cluster will be shutdown because of a planned electrical outage that will allow RPPM to 
   commission the new emergency power generator.
 
@@ -24,6 +9,21 @@
   - End date: Monday, October 21, 6:00 PM EDT
  
   If you have any further questions, do not hesitate to contact us at your earliest convenience (rps-spr@nrc-cnrc.gc.ca).
+
+- **Tuesday, October 22nd, 2024** - As a reminder, LoginTC is used as a second authentication service for:
+ 
+  - Bastion host for external access to Trixie High Performance Computing Clusters
+  - NRC external collab
+  - NetOps
+ 
+  A maintenance period is required to perform system upgrades. Therefore, the LoginTC service will be unavailable on<br>
+  **Tuesday, October 22nd, from 3PM to 5PM EDT**
+
+  Consequently, you will not be able to access the service for which LoginTC provides authentication.
+ 
+  Internal access to Trixie will still be available during this time.
+
+  If you have any questions regarding this maintenance, do not hesitate to communicate with us (rps-spr@nrc-cnrc.gc.ca)
 
 ## Current Issues / Outages
 
